@@ -1,62 +1,30 @@
 ---
 title: "Call Upload"
-description: "Upload call recordings to get an AI-scored QA report for each one."
+description: "Upload recordings and get an AI-scored QA report for each."
 icon: "upload"
 ---
 
-**Call Upload** sends call recordings to Xperia. Each recording is transcribed and scored, and its report appears in [Call Scoring](/Pages/callScoring) within minutes.
+**Calls → Call Upload**
 
-**To open it:** in the sidebar, under **Calls**, click **Call Upload**.
-
-<Tip>
-  Want Xperia to fetch calls from your phone system automatically? Click **Set up Integrator** at the top of the page, or see [Call Integration](/Pages/integrations).
-</Tip>
-
-## Balance
-
-The **Balance** card at the top-right shows your plan (**Prepaid** or **Postpaid**), the amount left out of your total, and how much you have used so far. Uploads are charged per call minute. See [Billing & Usage](/Pages/billing).
-
-## Call details
-
-Fill in these details before uploading. They apply to every file in the upload.
-
-| Field | Description |
-| --- | --- |
-| **Select agent name** | The agent who handled the call(s). |
-| **Select department name** | The agent's department. The department decides which scorecard (parameters and weightage) is used. |
-| **Call type** | **Human Agent** for calls handled by a person, or **AI Call** for calls handled by an AI agent. |
-| **Enter recording time** | The date and time the call was recorded. |
-| **Hangup by** | Who ended the call: **Agent** or **Customer** (or **Default**). |
-| **Call direction** | **Inbound** or **Outbound** (or **Default**). |
-
-## Upload recordings
-
-| Element | Description |
-| --- | --- |
-| **Stereo status** | Shows whether stereo accuracy is on. For example, _Stereo off · calls are treated as single-channel_. Click **Change** to open [Audio](/Pages/audioConfig). |
-| **Select audio files** | Drag and drop files here, or click **Browse local disk**. MP3 or WAV, under 50 MB each. You can upload several files at once. |
-| **Submit** | Uploads the files and starts scoring. |
-
-## Upload a call step by step
+<Frame>
+  <img
+    src="/images/xp-call-upload.jpg"
+    alt="Call Upload"
+  />
+</Frame>
 
 <Steps>
-  <Step title="Open Call Upload">
-    In the sidebar, under **Calls**, click **Call Upload**.
+  <Step title="Fill in call details">
+    Agent, department, **Human Agent** or **AI Call**, recording time, who hung up, direction.
   </Step>
-  <Step title="Fill in the call details">
-    Choose the agent and department, select **Human Agent** or **AI Call**, and add the recording time, who hung up, and the call direction.
-  </Step>
-  <Step title="Add your recordings">
-    Drag MP3 or WAV files onto the upload area, or click **Browse local disk**.
+  <Step title="Add recordings">
+    Drop MP3 or WAV files (under 50 MB each), or click **Browse local disk**.
   </Step>
   <Step title="Click Submit">
-    Xperia uploads and scores the calls.
-  </Step>
-  <Step title="Open the report">
-    Go to [Call Scoring](/Pages/callScoring). New calls appear at the top with the status **New**.
+    Reports appear in [Call Scoring](/Pages/callScoring) within minutes.
   </Step>
 </Steps>
 
-<Note>
-  If your recordings are stereo (agent and customer on separate channels), set the agent channel in [Audio](/Pages/audioConfig) **before** uploading. The setting applies to calls uploaded from then on.
-</Note>
+<Tip>
+  Stereo recordings? Set the agent channel in [Audio](/Pages/audioConfig) first. Want calls to arrive automatically? Click **Set up Integrator**.
+</Tip>

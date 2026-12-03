@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Xperia_Documentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#E59E00",
+    "light": "#FFB805",
+    "dark": "#B37A00"
   },
   "favicon": "/favicon.svg",
   "navigation": {
@@ -101,5 +101,27 @@
       "youtube": "https://www.youtube.com/@NajoomiTechnologies",
       "instagram": "https://www.instagram.com/najoomitechnologies/"
     }
+  },
+  "description": "Xperia user guide — AI call quality assurance and live call AI by Najoomi.",
+  "appearance": {
+    "default": "light"
+  },
+  "background": {
+    "color": {
+      "light": "#FAF9F6",
+      "dark": "#141210"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Poppins",
+      "weight": 600
+    },
+    "body": {
+      "family": "Inter"
+    }
+  },
+  "styling": {
+    "eyebrows": "section"
   }
 }

@@ -1,84 +1,28 @@
 ---
 title: "Specialized Parameters"
-description: "Set up fatal incidents that void a call, and trackers that watch every call for business signals such as churn risk."
+description: "Fatal incidents that zero a call, and trackers that watch for signals like churn risk."
 icon: "shield-halved"
 ---
 
-Specialized parameters are checks that work differently from normal scoring:
+**Configure → Parameter settings → Specialized parameters**
 
-| Type | Price | Effect on score |
-| --- | --- | --- |
-| **Fatal incidents** | Free | If one is detected, the call is voided and scored **zero**. |
-| **Trackers** | Paid (per call minute) | None — counted for insight only. |
+<Frame>
+  <img
+    src="/images/xp-specialized.jpg"
+    alt="Specialized parameters"
+  />
+</Frame>
 
-**To open it:** in the sidebar, under **Configure**, click **Parameter settings**, then open the **Specialized parameters** tab. Choose the **Call Type** and **Department** at the top first.
+<CardGroup cols={2}>
+  <Card title="Fatal incidents" color="#DC2626" icon="triangle-exclamation">
+    **Free.** If found, the call scores **zero**. Click **Add condition**.
+  </Card>
 
-## Fatal incidents
-
-Fatal incidents are serious breaches that shouldn't happen on any call — for example _Agent Used Abusive Languages_, _Compliance Disclosure Missed_, _Agent Abruptly Terminated Call_ or _Agent Misguided the Customer_.
-
-- Hover over **(i)** to see what a condition checks.
-- Each condition shows who last edited it and when.
-- Use the pencil to edit a condition, or the bin to delete it.
-
-### Add a fatal incident condition
-
-<Steps>
-
-<Step title="Click Add condition">
-
-In the **Fatal incidents** panel.
-
-</Step>
-
-<Step title="Describe the breach">
-
-Give it a clear name and describe exactly when it counts as fatal.
-
-</Step>
-
-<Step title="Save">
-
-Calls scored from now on are checked for it.
-
-</Step>
-
-</Steps>
-
-<Warning>
-  A fatal incident sets the whole call to **zero**. Keep conditions narrow and specific so that only genuinely serious breaches trigger them.
-</Warning>
+  <Card title="Trackers" color="#E59E00" icon="satellite-dish">
+    **Paid per minute.** For insight only, no effect on score. Click **Add tracker**.
+  </Card>
+</CardGroup>
 
 <Tip>
-  Click **Set up fatal incident email alerts →** to get an email for every call with a fatal incident. See [Emails & Alerts](/Pages/Fatal_Alerts#fatal-alerts).
+  Get an email for every fatal call: click **Set up fatal incident email alerts →**.
 </Tip>
-
-If a call was flagged by mistake, open its report, click **Edit scores**, and turn off the **Fatal incident** toggle. See [Edit a score](/Pages/callScoring#edit-a-score).
-
-## Trackers
-
-Trackers are watched on every call — for example **Churn Risk**, **Opportunity Scanning** or **Damaged Package Reporting**. They are counted for insight, with **no impact** on an agent's score.
-
-Each tracker shows its price per call minute, who last edited it, and an **On/Off** switch.
-
-### Add a tracker
-
-<Steps>
-  <Step title="Click Add tracker">
-    In the **Trackers** panel.
-  </Step>
-  <Step title="Describe what to watch for">
-    Give it a name and describe the signal in plain language.
-  </Step>
-  <Step title="Save and turn it on">
-    Make sure the switch is **On**. Calls scored from now on are checked for it.
-  </Step>
-</Steps>
-
-Turn a tracker **Off** to stop checking (and paying for) it without deleting it.
-
-## Where results appear
-
-- On each [call report](/Pages/callScoring#the-call-report).
-- In the **Specialized parameter** filter and in **Bulk export** on [Call Scoring](/Pages/callScoring).
-- On the **Specialized parameters** tab of the [Dashboard](/Pages/dashboard).

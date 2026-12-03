@@ -1,109 +1,59 @@
 ---
 title: "Parameter Settings"
-description: "Decide what every call is scored on: category weightage, custom parameters and work codes."
+description: "What every call is scored on: category weights, custom parameters and work codes."
 icon: "sliders"
 ---
 
-**Parameter settings** controls what the AI looks for in every call and how much each part counts. It has two pages:
+**Configure → Parameter settings**
 
-| Page | What it controls |
-| --- | --- |
-| **Parameters** | What each call is scored on — category weightage, custom parameters and [specialized parameters](/Pages/specializaParameters). |
-| **Work codes** | The call reasons the AI detects. |
-
-**To open it:** in the sidebar, under **Configure**, click **Parameter settings**.
-
-<Note>
-  Admins and Managers can change parameters. Changes apply to calls scored **from now on**; existing scores are kept.
-</Note>
-
-## Parameters
-
-At the top of the page, choose which scorecard you are editing:
-
-| Selector | Description |
-| --- | --- |
-| **Call Type** | **Human** agent calls or **AI** agent calls. Each has its own scorecard. |
-| **Department** | **Default**, or a specific department. Departments without their own settings use the Default scorecard. |
-
-The page has three tabs: **Category weightage**, **Custom parameters** and **Specialized parameters**.
+<Tip>
+  Choose **Call Type** and **Department** at the top first. Changes apply to new calls only.
+</Tip>
 
 ## Category weightage
 
-Categories are the built-in scoring areas, such as **Call Opening**, **Closing**, **Communication**, **Hold Procedure**, **Listening**, **Personalisation**, **Probing**, **Responsibility**, **Tone** and **Upselling**. Your own **Custom Parameter** category appears here too.
+Weights must add up to **100**. Click **Edit weights** to change them.
 
-Each category shows how many parameters it contains and how many points it is worth. The weights must add up to **100** — the badge at the top shows the current total (for example **Total 100 / 100**).
-
-- Click a category to see its parameters.
-- Hover over **(i)** next to a parameter to see what it checks.
-- Set a category to **0** to stop scoring it.
-
-### Change the weights
-
-<Steps>
-  <Step title="Choose the call type and department">
-    Use the **Call Type** and **Department** selectors at the top.
-  </Step>
-  <Step title="Click Edit weights">
-    The weight boxes become editable.
-  </Step>
-  <Step title="Enter the new weights">
-    Type the points for each category. Make sure the total is exactly **100**.
-  </Step>
-  <Step title="Save">
-    The new weights apply to calls scored from now on.
-  </Step>
-</Steps>
+<Frame>
+  <img
+    src="/images/xp-parameters.jpg"
+    alt="Category weightage"
+  />
+</Frame>
 
 ## Custom parameters
 
-Custom parameters are checks you write in plain language, specific to your business — for example _agent confirmed the delivery address_. They are scored on every call and count toward the total.
+Your own checks, scored on every call.
 
-The table lists each parameter with its **Display name**, **Data type** (**bool** for yes/no checks, **float** for partial marks), **Parameter cost** (per call minute), the **Departments** it applies to, and its **Description**. Use the pencil to edit a parameter, or the bin to delete it.
+<Frame>
+  <img
+    src="/images/xp-custom-parameters.jpg"
+    alt="Custom parameters"
+  />
+</Frame>
 
 ### Add a custom parameter
 
-Click **Add parameter**. A four-step wizard opens:
+Click **Add parameter** and follow 4 steps: **Describe it → Review the cost → Set its weight → Done**.
 
-<Steps>
-  <Step title="Describe it">
-    - **Parameter name** — a short, clear name, for example _Politeness_, _Greeting_ or _Issue Resolution_.
-    - **Mark it false if…** — describe the situations where the behavior should be considered negative and marks should be deducted.
-    - **Departments** — choose where the parameter is scored, or click **Select all**. Leave all unselected to add it to the **Default** set.
-    - **Check this on every call** — when on, every call is checked for this, even when the behavior wasn't needed. Click **When should I turn this on?** for guidance.
-  </Step>
-  <Step title="Review the cost">
-    See what the parameter will cost per call minute before you add it.
-  </Step>
-  <Step title="Set its weight">
-    Choose how many points the parameter is worth.
-  </Step>
-  <Step title="Done">
-    The parameter is added and is scored on calls from now on.
-  </Step>
-</Steps>
+<Frame>
+  <img
+    src="/images/xp-add-parameter.jpg"
+    alt="Add a custom parameter"
+  />
+</Frame>
 
 <Tip>
-  Write the **Mark it false if…** text the way you'd explain it to a new QA analyst. Clear, specific conditions give the most accurate scores. You can also start from a call report: click **Add a custom parameter →** below the scores.
+  Write **Mark it false if…** like you'd explain it to a new QA analyst.
 </Tip>
-
-## Specialized parameters
-
-The **Specialized parameters** tab holds **fatal incidents** (serious breaches that zero the score) and **trackers** (signals such as churn risk that don't affect the score). See [Specialized Parameters](/Pages/specializaParameters).
 
 ## Work codes
 
-A work code is the reason for each call — for example _wrong size shoe_ or _audio quality issue_. It appears on every call report and can be used in filters.
+The reason for each call. Choose **AI-generated** or **Custom list**.
 
-**To open it:** in **Parameter settings**, click **Work codes**.
-
-Choose how work codes are assigned:
-
-| Method | How it works |
-| --- | --- |
-| **AI-generated** | The AI picks a short code from what the call is about. |
-| **Custom list** | You create your own list of codes, and the AI picks the best match for each call. |
-
-<Note>
-  Reviewers can correct a call's work code from the report's edit mode. See [Edit a score](/Pages/callScoring#edit-a-score).
-</Note>
+<Frame>
+  <img
+    src="/images/xp-work-codes.jpg"
+    alt="Work codes"
+  />
+</Frame>

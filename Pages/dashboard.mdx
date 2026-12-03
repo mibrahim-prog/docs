@@ -1,66 +1,47 @@
 ---
 title: "Dashboard"
-description: "See how your calls scored — by agent, category, parameter and department — and spot what needs fixing."
+description: "How your calls scored — by agent, category, parameter and department."
 icon: "chart-line"
 ---
 
-The **Dashboard** is your performance overview. It shows how your calls scored, by agent, category and parameter, for the period and filters you choose.
+**Insights → Dashboard**
 
-**To open it:** in the sidebar, under **Insights**, click **Dashboard**.
+<Frame>
+  <img
+    src="/images/xp-dashboard.jpg"
+    alt="Dashboard"
+  />
+</Frame>
 
-<Note>
-  Admins and Managers can open the Dashboard. Agents see it only if an Admin gives them access. See [Team & Access](/Pages/usersAndRoles#what-each-role-can-do).
-</Note>
+<Tip>
+  Use the filters at the top — **Agent**, **Dept**, **Range** and **Call type** — to change every chart. Click **Export** to download.
+</Tip>
+
+## What you see
+
+| Area | Shows |
+| --- | --- |
+| **Tiles** | Average score vs 80% target, total calls, dead calls, fatal incidents |
+| **Things to fix** | Agents below target — click **Ask AI why →** |
+| **Score trend** | Average score per month |
+| **Agent analytics** | Agents ranked: On target, Close, Needs coaching |
+| **Category scoring** | Points earned per category |
+| **Department performance** | Departments ranked, lowest first |
+
+<Frame>
+  <img
+    src="/images/xp-dashboard-charts.jpg"
+    alt="Dashboard charts"
+  />
+</Frame>
 
 ## Tabs
 
-| Tab | What it shows |
-| --- | --- |
-| **Analytics** | Overall scores, trends, agents, categories and departments (described below). |
-| **Custom parameters** | How calls performed on each of your [custom parameters](/Pages/customParameters#custom-parameters). |
-| **Specialized parameters** | Results for your [fatal incident conditions and trackers](/Pages/specializaParameters), such as churn risk. |
+**Analytics** (above), **Custom parameters**, and **Specialized parameters** — warnings and positive signs such as churn risk.
 
-## Filters
-
-The filter bar applies to every chart on the tab:
-
-| Filter | Options |
-| --- | --- |
-| **Agent** | All agents, or one agent. |
-| **Dept** | All departments, or one department. |
-| **Range** | Today, Yesterday, Last 7 days, Last 30 days, This month, Last 90 days, Last 6 months, Last year, or **Custom range**. The exact dates are shown next to the filters. |
-| **Call type** | **Human** agent calls or **AI** agent calls. |
-
-Click **Export** at the top-right to download the dashboard for the current filters.
-
-## Summary tiles
-
-| Tile | Meaning |
-| --- | --- |
-| **Average score** | Average score of the calls in the period, compared with the **80%** target (for example _below target_). |
-| **Total calls** | Calls scored in this period. |
-| **Dead calls** | Calls with no speech, or too short to score. Click **View** to see them. |
-| **Fatal incidents** | Calls with a fatal mistake. Click **View** to open them in Call Scoring. |
-
-### Things to fix
-
-When something needs attention, a highlighted banner sums it up — for example _9 agents below 65%_, with their names. Click **Ask AI why →** to ask the [AI Assistant](/Pages/aiAssistant) to explain it.
-
-## Charts
-
-| Chart | What it shows |
-| --- | --- |
-| **Score trend** | Average score per month against the 80% target. |
-| **Score distribution** | How many calls fall in each score range. |
-| **Agent analytics** | Average score per agent, highest first. Agents are marked **On target**, **Close**, or **Needs coaching**. Use **Show** to choose how many agents appear per page, and **Previous / Next** to page through them. |
-| **Category scoring** | Share of possible points earned in each category, against a 70% target. |
-| **Category parameters** | Choose a category to see each of its parameters: average points obtained and the points available (**Out of**). |
-| **Department performance** | Average score of each department, as a percentage of each call's own total, with the change against the previous period. **Sort** by **Lowest score**, **Most calls** or **Most fatal**. |
-
-<Tip>
-  Use **Agent analytics** together with [Agent Reports](/Pages/agentReports) to plan coaching: find agents marked **Needs coaching**, then open their calls in [Call Scoring](/Pages/callScoring).
-</Tip>
-
-## Dashboard or Advanced BI?
-
-The Dashboard is included in every workspace. [Advanced BI](/Pages/advancedBI) is a paid add-on with interactive Tableau reports, extra filters (parameter, category and work code), period comparisons, cross-filtering, CSV export and saved views.
+<Frame>
+  <img
+    src="/images/xp-dashboard-specialized.jpg"
+    alt="Specialized parameters tab"
+  />
+</Frame>

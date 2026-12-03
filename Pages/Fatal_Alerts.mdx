@@ -1,80 +1,47 @@
 ---
 title: "Emails & Alerts"
-description: "Choose which emails Xperia sends — agent reports, daily call reports, fatal alerts and live call alerts — and who receives them."
+description: "Choose which emails Xperia sends, and who gets them."
 icon: "envelope"
 ---
 
-**Emails & alerts** controls which emails Xperia sends, and who gets them.
+**Configure → Emails & alerts**
 
-**To open it:** in the sidebar, under **Configure**, click **Emails & alerts**.
-
-The page has four tabs:
-
-| Tab | What it sends | Price |
+| Tab | Sends | Price |
 | --- | --- | --- |
-| **Agent reports** | A monthly performance report for each agent. | \$1 per report |
-| **Call reports** | A daily per-call scoring report. | Free |
-| **Fatal alerts** | An email for every uploaded call with a fatal incident. | Free |
-| **Live call alerts** | An email when a live call breaks a rule or triggers an alert. | Free |
+| **Agent reports** | Monthly report per agent | \$1 per report |
+| **Call reports** | Daily per-call PDF | Free |
+| **Fatal alerts** | Email for every fatal call | Free |
+| **Live call alerts** | Email when a live call breaks a rule | Free |
 
 ## Agent reports
 
-The monthly agent performance report is sent to each agent and the people you add. Each report costs \$1.00 the first time it is generated, by auto-email or manual download. Re-sends and re-downloads are free. Click **Download sample** to see an example.
+Click **Add agent**, then **Edit recipients** to add Cc. Use the switch to pause.
 
-## Call reports
-
-A daily call scoring report — a per-call PDF with the QA scorecard, AI summary and coaching suggestions — emailed every morning at no cost.
-
-## Manage recipients (Agent reports and Call reports)
-
-Both tabs use the same recipient list. Each row shows an agent, the email the report goes to, and any **Cc** addresses.
-
-| Control | What it does |
-| --- | --- |
-| **Search agents** | Find an agent in the list. |
-| **Add agent** | Add an agent and choose who receives their report. |
-| **Edit recipients** | Change the agent's email and **Cc** list. |
-| **On / Off switch** | Pause or resume emails for that agent. |
-| **Delete** | Remove the agent from the list. |
-| **Select all** | Select every agent at once. |
-
-<Steps>
-  <Step title="Click Add agent">
-    On the **Agent reports** or **Call reports** tab.
-  </Step>
-  <Step title="Choose the agent and recipients">
-    Enter the email address the report goes to, and add managers or team leads in **Cc**.
-  </Step>
-  <Step title="Save">
-    Make sure the agent's switch is **On**.
-  </Step>
-</Steps>
+<Frame>
+  <img
+    src="/images/xp-emails-agent.jpg"
+    alt="Agent reports emails"
+  />
+</Frame>
 
 ## Fatal alerts
 
-An email for every uploaded call with a [fatal incident](/Pages/specializaParameters#fatal-incidents).
+Turn **Alerts on**, add emails in **To** and **Cc**, click **Save**.
 
-<Steps>
-  <Step title="Open the Fatal alerts tab">
-  </Step>
-  <Step title="Turn Alerts on">
-  </Step>
-  <Step title="Add recipients">
-    Add addresses in **To** and, optionally, **Cc**.
-  </Step>
-  <Step title="Click Save">
-  </Step>
-</Steps>
+<Frame>
+  <img
+    src="/images/xp-emails-fatal.jpg"
+    alt="Fatal alerts"
+  />
+</Frame>
 
 ## Live call alerts
 
-Alert emails for calls monitored with [Live Call AI](/Pages/liveCallAI). Set them per department.
+Choose who is emailed per department, and when.
 
-| Column | Description |
-| --- | --- |
-| **Calls from** | **All departments**, or a specific department. Shows when the rule was last changed. |
-| **Send to** | Who receives the email. |
-| **Email when** | **A workflow alert fires** and/or **A fatal rule is broken**. |
-| **On** | Turns the rule on or off. |
-
-Click **Add department** to give a department its own recipients. Alerts themselves are defined in each department's [workflow](/Pages/liveCallAI#workflows).
+<Frame>
+  <img
+    src="/images/xp-emails-live.jpg"
+    alt="Live call alerts"
+  />
+</Frame>

@@ -1,42 +1,36 @@
 ---
 title: "Security & Privacy"
-description: "Protect sign-in with two-factor authentication, hide customer details in file names, and control how long call data is kept."
+description: "Two-factor sign-in, hidden file names, and how long data is kept. Admins only."
 icon: "lock"
 ---
 
-**Security & privacy** has two pages: **Security** (sign-in and privacy rules) and **Data retention** (how long calls and recordings are kept).
-
-**To open it:** in the sidebar, under **Administration**, click **Security & privacy**.
-
-<Note>
-  Only organization **Admins** can change these settings.
-</Note>
+**Administration → Security & privacy**
 
 ## Security
 
-Protect sign-in and hide details that identify customers.
+<Frame>
+  <img
+    src="/images/xp-security.jpg"
+    alt="Security"
+  />
+</Frame>
 
-| Setting | Description |
+| Setting | Does |
 | --- | --- |
-| **Hide file names** | File names often hold phone numbers. When on, users see them masked — for example on [Call Scoring](/Pages/callScoring). |
-| **Two-factor authentication** | Everyone must enter a code from an authenticator app at every sign-in. |
-
-<Tip>
-  We recommend turning on **Two-factor authentication** for every workspace. Users can also turn on **Two-step sign-in** for themselves from the user menu. See [Signing In](/Pages/signIn#your-user-menu).
-</Tip>
+| **Hide file names** | Masks file names that may hold phone numbers |
+| **Two-factor authentication** | Code from an authenticator app at every sign-in |
 
 ## Data retention
 
-How long call data is kept before it is deleted for good.
+How long uploaded calls and live recordings are kept before they are deleted for good.
 
-**To open it:** in **Security & privacy**, click **Data retention**.
-
-| Setting | Description |
-| --- | --- |
-| **Uploaded call records** | Uploaded recordings, transcripts and scores. Choose **30 days**, **90 days**, or enter an exact number of days. |
-| **Live call recordings** | Audio of monitored calls, kept for the [Live Monitoring](/Pages/liveMonitoring) call log. It has its own period (for example 7 days), separate from uploaded call records. Click **Change period** to change it, or **Record calls settings** to choose which calls are recorded. |
-| **Save changes** | Applies the new periods. |
+<Frame>
+  <img
+    src="/images/xp-retention.jpg"
+    alt="Data retention"
+  />
+</Frame>
 
 <Warning>
-  Data older than the retention period is deleted for good. Confirm the period meets your compliance and audit requirements before shortening it.
+  Deleted data can't be recovered.
 </Warning>

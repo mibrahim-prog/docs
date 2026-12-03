@@ -1,104 +1,52 @@
 ---
 title: "Team & Access"
-description: "Invite teammates, assign roles and departments, give Live Call AI seats, and manage your departments."
+description: "Invite users, set roles and seats, and manage departments."
 icon: "users"
 ---
 
-**Team & access** controls who can sign in and what they can see. It has two pages: **Users & access** and **Departments**.
-
-**To open it:** in the sidebar, under **Administration**, click **Team & access**.
+**Administration → Team & access**
 
 ## Users & access
 
-Who can sign in, their role, departments and Live Call AI seats.
-
-### Summary tiles
-
-| Tile | Meaning |
-| --- | --- |
-| **Users** | Everyone in your organization. |
-| **Admins · Managers · Agents** | How many users have each role. |
-| **Live seats** | Live Call AI seats in use, for example _Monitoring 0/3 · Assist 0/3_. |
-
-### The user list
-
-| Column | Description |
-| --- | --- |
-| **User** | Name and email (or username). |
-| **Role** | Admin, Manager or Agent. |
-| **Department** | The departments the user belongs to (**All** if not limited). |
-| **Status** | For example **Active**. |
-| **Monitoring** | Tick to give the user a [live monitoring](/Pages/liveCallAI) seat. |
-| **Assist** | Tick to give the user an [agent assist](/Pages/liveCallAI) seat. |
-| **Actions** | **Edit access** to change role, departments or seats; **Delete** to remove the user. |
-
-Search by name or email, filter by role with **All roles**, and click **Refresh** to reload the list.
-
-### Invite a user
+<Frame>
+  <img
+    src="/images/xp-users.jpg"
+    alt={"Users & access"}
+  />
+</Frame>
 
 <Steps>
   <Step title="Click Add user">
-    At the top-right. The **Add New User** dialog opens.
+    Enter email and name.
   </Step>
-  <Step title="Enter the email address">
-    The invitation is sent to this address.
+  <Step title="Pick a role">
+    Admin, Manager or Agent. Department is optional.
   </Step>
-  <Step title="Enter the full name">
-    Type a name or pick an existing agent. This is how the user is shown, and they can't change it themselves.
-  </Step>
-  <Step title="Select a role">
-    **Admin**, **Manager** or **Agent**.
-  </Step>
-  <Step title="Choose a department (optional)">
-    Limit the user to a department.
-  </Step>
-  <Step title="Give an Agent Assist seat (optional)">
-    Tick **Give an Agent Assist seat and email the desktop app install link and setup guide** if the agent will use agent assist.
-  </Step>
-  <Step title="Click Add User">
-    The user receives an email invitation.
+  <Step title="Add User">
+    They get an email invite. Tick the Agent Assist box to send the desktop app link.
   </Step>
 </Steps>
 
+Tick **Monitoring** or **Assist** to give a Live Call AI seat.
+
 ## What each role can do
 
-| Role | Summary |
-| --- | --- |
-| **Admin** | Every page and every setting, billing included. |
-| **Manager** | Dashboards, scoring, Live Call AI and limited settings for their departments. |
-| **Agent** | Upload, their own calls, reports and live monitoring. An Admin can also give them the Dashboard. |
-
-| Capability | Admin | Manager | Agent |
+|  | Admin | Manager | Agent |
 | --- | :-: | :-: | :-: |
-| Analytics Dashboard | ✅ | ✅ | If an Admin gives it |
-| Advanced BI Dashboard | ✅ | ✅ | — |
-| Upload Calls | ✅ | ✅ | ✅ |
-| Call History | ✅ | ✅ | Own calls |
-| Scoring & Parameters | ✅ | ✅ | — |
-| Agent Reports | ✅ | ✅ | Own, view only |
-| Live Monitoring Report | ✅ | ✅ | Own calls |
-| Department Management | ✅ | ✅ | — |
-| Work Codes | ✅ | ✅ | — |
-| Report Mailing | ✅ | ✅ | — |
-| Call Integration Setup | ✅ | ✅ | — |
-| User Management / Invites | ✅ | — | — |
-| Billing | ✅ | — | — |
-| Data Retention Settings | ✅ | — | — |
-| Security Settings | ✅ | — | — |
-
-<Tip>
-  Follow the principle of least privilege: QA leads and supervisors usually need **Manager**; agents need **Agent**.
-</Tip>
+| Dashboard | ✅ | ✅ | If given |
+| Upload & own calls | ✅ | ✅ | ✅ |
+| All calls, scoring, parameters | ✅ | ✅ | — |
+| Reports | ✅ | ✅ | Own |
+| Integrations, emails, departments | ✅ | ✅ | — |
+| Users, billing, security, retention | ✅ | — | — |
 
 ## Departments
 
-Departments are the teams in your organization — for example _Support_, _Sales_ or _Collections_. Each can have its own [parameters](/Pages/customParameters), [Live Call AI workflow](/Pages/liveCallAI#workflows) and rules.
+Each team can have its own parameters, workflow and rules.
 
-**To open it:** in **Team & access**, click **Departments**.
-
-| Element | Description |
-| --- | --- |
-| **Add department** | Create a new department. |
-| **Department · Parameters · Users** | Each department with how many parameters and users it has. |
-| **Parameters** | Opens the department's scorecard in [Parameter Settings](/Pages/customParameters). |
-| **Delete** | Removes the department. This can't be undone. |
+<Frame>
+  <img
+    src="/images/xp-departments.jpg"
+    alt="Departments"
+  />
+</Frame>

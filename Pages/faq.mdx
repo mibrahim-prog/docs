@@ -1,113 +1,47 @@
 ---
 title: "FAQ & Troubleshooting"
-description: "Answers to common questions and fixes for common issues in Xperia."
+description: "Quick answers to common questions."
 icon: "circle-question"
 ---
 
-## Scoring
-
 <AccordionGroup>
-  <Accordion title="How is a call's score calculated?">
-    Each call is scored out of 100. The points are distributed across categories and parameters on the [Category weightage](/Pages/customParameters#category-weightage) tab for the call's call type and department. The score on the report is the sum of the points earned.
+  <Accordion title="Why does a call show 'Fatal incident'?">
+    It matched a [fatal condition](/Pages/specializaParameters), so it scores zero. Wrong? Open it, click **Edit scores**, turn off **Fatal incident**.
   </Accordion>
 
-  <Accordion title="Why does a call show 'Fatal incident' instead of a score?">
-    The call matched one of your [fatal incident conditions](/Pages/specializaParameters#fatal-incidents), which voids the call and scores it zero. If it was flagged by mistake, open the report, click **Edit scores**, and turn off the **Fatal incident** toggle.
+  <Accordion title="I changed weights. Why didn't old calls change?">
+    Changes apply to new calls only.
   </Accordion>
 
-  <Accordion title="Do trackers affect the score?">
-    No. Trackers are for insight only. Only categories, custom parameters and fatal incidents affect the score.
+  <Accordion title="The AI scored a call wrong">
+    Click **Edit scores** to fix it. If it keeps happening, improve the parameter in [Parameter Settings](/Pages/customParameters).
   </Accordion>
 
-  <Accordion title="I changed the weightage. Why didn't old calls change?">
-    Weightage and parameter changes apply to calls scored **from now on**. Existing scores are kept.
-  </Accordion>
-
-  <Accordion title="The AI scored a call incorrectly. What should I do?">
-    Open the report, click **Edit scores**, correct the score, then click **Mark as reviewed**. If the same mistake keeps happening, refine the parameter's description in [Parameter Settings](/Pages/customParameters).
-  </Accordion>
-
-  <Accordion title="An agent appealed a score. Where do I answer it?">
-    Click the **Appealed for review** tile on [Call Scoring](/Pages/callScoring), open the call and click **Respond to Review**. See [Answer a score appeal](/Pages/callScoring#answer-a-score-appeal).
-  </Accordion>
-</AccordionGroup>
-
-## Uploads and integrations
-
-<AccordionGroup>
-  <Accordion title="Which audio files can I upload?">
-    MP3 or WAV files under 50 MB each. You can upload several files at once.
-  </Accordion>
-
-  <Accordion title="A call has no score">
-    The recording couldn't be scored — usually because the audio is corrupt, silent, or too short. Very short or silent calls are counted as **Dead calls** on the Dashboard. Re-upload the original file, and contact support with the file name if it fails again.
+  <Accordion title="Which files can I upload?">
+    MP3 or WAV, under 50 MB each.
   </Accordion>
 
   <Accordion title="Calls aren't arriving from my phone system">
-    On [Call Integration](/Pages/integrations), check that the integration is **On**, that **Processing calls from** is set correctly, that **Limits** aren't too low, and that your **Filters** aren't excluding the calls.
+    Check [Call Integration](/Pages/integrations): switch **On**, start time, limits and filters.
   </Accordion>
 
-  <Accordion title="The agent is being scored on what the customer said">
-    Your stereo channel is probably swapped. Check [Audio](/Pages/audioConfig) and select the correct agent channel.
+  <Accordion title="The agent is scored on what the customer said">
+    Swap the channel in [Audio](/Pages/audioConfig).
   </Accordion>
 
-  <Accordion title="A resource stopped working partway through the day">
-    A [spending limit](/Pages/billing#spending-limits) has probably been reached. The resource resumes at midnight (daily limit) or on the 1st (monthly limit), Pakistan time — or an Admin can raise the limit.
-  </Accordion>
-</AccordionGroup>
-
-## Live Call AI
-
-<AccordionGroup>
-  <Accordion title="Live monitoring isn't checking an agent's calls">
-    Check that live monitoring is **On** in [Live Call AI Setup](/Pages/liveCallAI), that the agent has a **Monitoring** seat in [Team & Access](/Pages/usersAndRoles), that the agent is signed in to the desktop app, and that no [monitoring rule](/Pages/liveCallAI#monitoring-rules) excludes their calls.
+  <Accordion title="Something stopped partway through the day">
+    A [spending limit](/Pages/billing#spending-limits) was reached. It resumes at midnight or on the 1st.
   </Accordion>
 
-  <Accordion title="Agent assist can't look up account details">
-    The situation needs a working connection. On [Live Call AI Setup → Connections](/Pages/liveCallAI#connections), click **Test** next to the API, and check its credential.
+  <Accordion title="Live monitoring isn't checking an agent">
+    Check it is **On**, the agent has a **Monitoring** seat, and is signed in to the desktop app. See [Live Call AI Setup](/Pages/liveCallAI).
   </Accordion>
 
-  <Accordion title="Do live calls also appear in Call Scoring?">
-    Only if **Score on Xperia** is on for that agent or department in [Monitoring rules](/Pages/liveCallAI#monitoring-rules). The call is then scored and charged like an upload.
+  <Accordion title="I can't see some pages">
+    Your role limits access. See [Team & Access](/Pages/usersAndRoles).
   </Accordion>
 </AccordionGroup>
 
-## Reports and alerts
-
-<AccordionGroup>
-  <Accordion title="How much do agent reports cost?">
-    \$1.00 per report the first time it is generated. Re-downloading and re-sending are free. Regenerating the current month for newer data costs \$1.00 each time.
-  </Accordion>
-
-  <Accordion title="How do I get notified about fatal incidents?">
-    Go to **Emails & alerts → Fatal alerts**, turn **Alerts on**, add recipients and click **Save**. See [Emails & Alerts](/Pages/Fatal_Alerts#fatal-alerts). For live calls, use **Live call alerts**.
-  </Accordion>
-
-  <Accordion title="How do I export many reports at once?">
-    On [Call Scoring](/Pages/callScoring#download-or-email-reports-in-bulk), click **Bulk export**, choose the day or date range and filters, pick PDF or CSV, then **Download** or **Send by email**.
-  </Accordion>
-</AccordionGroup>
-
-## Access and account
-
-<AccordionGroup>
-  <Accordion title="I can't see some pages in the sidebar">
-    Your role limits what you can access. **Agents** see only upload, their own calls, reports and live monitoring; **Managers** can't manage users, billing, retention or security. Ask an Admin to change your role. See [Team & Access](/Pages/usersAndRoles#what-each-role-can-do).
-  </Accordion>
-
-  <Accordion title="The AI Assistant or Advanced BI says the subscription has expired">
-    The subscription needs to be renewed. An Admin can do this from [Billing & Usage → Payments & plans](/Pages/billing#payments-and-plans).
-  </Accordion>
-
-  <Accordion title="How do I switch between dark and light mode?">
-    Open the user menu at the bottom of the sidebar and choose **Light**, **Dark** or **System** under **Theme**.
-  </Accordion>
-
-  <Accordion title="How do I see the portal tour again?">
-    Click the **?** icon at the top-right, or open the user menu, and choose **Replay the tour**.
-  </Accordion>
-</AccordionGroup>
-
-## Still need help?
-
-Click the **?** icon at the top-right and choose **Contact support**, or email [hello@najoomi.ai](mailto:hello@najoomi.ai).
+<Card title="Still need help?" icon="headset" href="mailto:hello@najoomi.ai">
+  Click **?** → **Contact support** in Xperia, or email [hello@najoomi.ai](mailto:hello@najoomi.ai).
+</Card>
