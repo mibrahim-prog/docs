@@ -1,125 +1,84 @@
 ---
 title: "Specialized Parameters"
-description: "Void calls automatically with fatal incident conditions, and monitor every call for business signals with trackers."
+description: "Set up fatal incidents that void a call, and trackers that watch every call for business signals such as churn risk."
 icon: "shield-halved"
 ---
 
-Specialized parameters are QA concepts with their own definitions, separate from the weighted scorecard.
+Specialized parameters are checks that work differently from normal scoring:
 
-**To open them:** go to **Parameter** → **Specialized Parameter**.
-
-There are two kinds:
-
-|  | **Fatal Incident** | **Trackers** |
+| Type | Price | Effect on score |
 | --- | --- | --- |
-| **Purpose** | Catch serious breaches that should never happen | Watch for business signals — risks or opportunities |
-| **Effect on score** | Call is voided and scored **zero** | **None** — counted for insight only |
-| **Cost** | Free | Paid, per call minute |
-| **Examples** | Abusive language, missed disclosure, agent hung up on the customer | Churn risk, upsell opportunity, customer dissatisfaction |
+| **Fatal incidents** | Free | If one is detected, the call is voided and scored **zero**. |
+| **Trackers** | Paid (per call minute) | None — counted for insight only. |
+
+**To open it:** in the sidebar, under **Configure**, click **Parameter settings**, then open the **Specialized parameters** tab. Choose the **Call Type** and **Department** at the top first.
 
 ## Fatal incidents
 
-<Frame caption="Fatal Incident tab">
-  <img
-    src="/images/guide-fatal-incidents.jpg"
-    alt="Fatal Incident tab with numbered callouts"
-  />
-</Frame>
+Fatal incidents are serious breaches that shouldn't happen on any call — for example _Agent Used Abusive Languages_, _Compliance Disclosure Missed_, _Agent Abruptly Terminated Call_ or _Agent Misguided the Customer_.
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Fatal Incident · Trackers** | Switch between the two kinds of specialized parameters. |
-| 2 | **Add condition** | Create a new fatal incident condition. |
-| 3 | **Set up fatal incident email alerts** | Shortcut to [Reports & Alerts](/Pages/Fatal_Alerts). |
-| 4 | **Edit · Delete** | Change or remove a condition. |
+- Hover over **(i)** to see what a condition checks.
+- Each condition shows who last edited it and when.
+- Use the pencil to edit a condition, or the bin to delete it.
 
-If **any** condition is detected on a call, Xperia voids the call and scores it zero. In Call Scoring the score shows **Fatal Incident** in red, and the Dashboard counts it under **Fatal Incidents**.
-
-### Example conditions
-
-| Condition | Triggers when… |
-| --- | --- |
-| **Agent Used Abusive Language** | The agent uses insulting, threatening, or abusive language. |
-| **Compliance Disclosure Missed** | A required legal or compliance disclosure is not read. |
-| **Agent Abruptly Terminated Call** | The agent disconnects mid-conversation without resolving the issue. |
-| **Agent Misguided the Customer** | The agent deliberately gives false or misleading information. |
-
-### Add a condition
+### Add a fatal incident condition
 
 <Steps>
 
 <Step title="Click Add condition">
 
-A form opens above the list.
+In the **Fatal incidents** panel.
 
 </Step>
 
-<Step title="Name the condition">
+<Step title="Describe the breach">
 
-For example, _Agent Used Abusive Language_.
-
-</Step>
-
-<Step title="Describe what should trigger it">
-
-Be specific: _Agent uses abusive, insulting, or inappropriate language._
+Give it a clear name and describe exactly when it counts as fatal.
 
 </Step>
 
 <Step title="Save">
 
-Click **Add condition**. It applies to calls scored from now on.
-
-
+Calls scored from now on are checked for it.
 
 </Step>
 
 </Steps>
 
 <Warning>
-  Keep conditions narrow and specific. A broad condition such as "agent sounded rude" can void many legitimate calls. If a call is flagged by mistake, a reviewer can turn off the **Fatal Incident** toggle in the report's edit mode.
+  A fatal incident sets the whole call to **zero**. Keep conditions narrow and specific so that only genuinely serious breaches trigger them.
 </Warning>
+
+<Tip>
+  Click **Set up fatal incident email alerts →** to get an email for every call with a fatal incident. See [Emails & Alerts](/Pages/Fatal_Alerts#fatal-alerts).
+</Tip>
+
+If a call was flagged by mistake, open its report, click **Edit scores**, and turn off the **Fatal incident** toggle. See [Edit a score](/Pages/callScoring#edit-a-score).
 
 ## Trackers
 
-<Frame caption="Trackers tab">
-  <img
-    src="/images/guide-trackers.jpg"
-    alt="Trackers tab with numbered callouts"
-  />
-</Frame>
+Trackers are watched on every call — for example **Churn Risk**, **Opportunity Scanning** or **Damaged Package Reporting**. They are counted for insight, with **no impact** on an agent's score.
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Create Specialized Parameter** | Create a new tracker. |
-| 2 | **Cost** | Extra charge per call minute while the tracker is on. |
-| 3 | **On/Off · Edit** | Pause or resume the tracker, or edit its definition. |
+Each tracker shows its price per call minute, who last edited it, and an **On/Off** switch.
 
-The **Summary** column shows what each tracker looks for and who last edited it.
+### Add a tracker
 
-### Create a tracker
+<Steps>
+  <Step title="Click Add tracker">
+    In the **Trackers** panel.
+  </Step>
+  <Step title="Describe what to watch for">
+    Give it a name and describe the signal in plain language.
+  </Step>
+  <Step title="Save and turn it on">
+    Make sure the switch is **On**. Calls scored from now on are checked for it.
+  </Step>
+</Steps>
 
-<Frame caption="Add Specialized Parameter dialog">
-  <img
-    src="/images/guide-tracker-create.jpg"
-    alt="Add Specialized Parameter dialog with numbered callouts"
-  />
-</Frame>
+Turn a tracker **Off** to stop checking (and paying for) it without deleting it.
 
-| # | Field | Description |
-| :-: | --- | --- |
-| 1 | **Name** | For example, _Refund Risk_. |
-| 2 | **Describe what it should look for** | For example, _Flag calls where the customer asks for a refund and seems likely to escalate if denied._ |
-| 3 | **Warning sign · Positive signal** | Whether a match is bad news (red) or good news (green). |
-| 4 | **Generate** | Xperia writes the full definition for you to review and save. |
+## Where results appear
 
-### Where tracker results appear
-
-- **Call reports** — matched trackers appear as tags under _Call Details_.
-- **Dashboard → Specialized Parameters** — flagged vs. total calls; click a bar or **View calls** to see them.
-- **Call Scoring → Filters** — filter by **Specialized Parameter**.
-- **Bulk Download** — export only calls flagged by a tracker.
-
-<Tip>
-  Switch a tracker **Off** to stop paying for it without losing its definition.
-</Tip>
+- On each [call report](/Pages/callScoring#the-call-report).
+- In the **Specialized parameter** filter and in **Bulk export** on [Call Scoring](/Pages/callScoring).
+- On the **Specialized parameters** tab of the [Dashboard](/Pages/dashboard).

@@ -1,155 +1,109 @@
 ---
-title: "Scoring Parameters"
-description: "Control how calls are scored: distribute category weightage and create custom parameters in plain language."
+title: "Parameter Settings"
+description: "Decide what every call is scored on: category weightage, custom parameters and work codes."
 icon: "sliders"
 ---
 
-The **Parameter** page defines what Xperia checks on every call and how many points each check is worth.
+**Parameter settings** controls what the AI looks for in every call and how much each part counts. It has two pages:
 
-**To open it:** in the sidebar, under **Configuration**, click **Parameter**.
+| Page | What it controls |
+| --- | --- |
+| **Parameters** | What each call is scored on — category weightage, custom parameters and [specialized parameters](/Pages/specializaParameters). |
+| **Work codes** | The call reasons the AI detects. |
 
-The page has three tabs:
+**To open it:** in the sidebar, under **Configure**, click **Parameter settings**.
 
-<CardGroup cols={3}>
-  <Card title="Categories Weightage" icon="scale-balanced" href="#categories-weightage">
-    Distribute 100 points across categories and parameters.
-  </Card>
+<Note>
+  Admins and Managers can change parameters. Changes apply to calls scored **from now on**; existing scores are kept.
+</Note>
 
-  <Card title="Custom Parameter" icon="pen-to-square" href="#custom-parameters">
-    Create your own checks in plain language.
-  </Card>
+## Parameters
 
-  <Card title="Specialized Parameter" icon="shield-halved" href="/Pages/specializaParameters">
-    Fatal incidents and trackers.
-  </Card>
-</CardGroup>
+At the top of the page, choose which scorecard you are editing:
 
-<Warning>
-  Every **Call Type** (Human or AI) and **Department** combination has its own setup. Always check both selectors before making changes.
-</Warning>
+| Selector | Description |
+| --- | --- |
+| **Call Type** | **Human** agent calls or **AI** agent calls. Each has its own scorecard. |
+| **Department** | **Default**, or a specific department. Departments without their own settings use the Default scorecard. |
 
-## Categories Weightage
+The page has three tabs: **Category weightage**, **Custom parameters** and **Specialized parameters**.
 
-<Frame caption="Categories Weightage tab">
-  <img
-    src="/images/guide-categories-weightage.jpg"
-    alt="Categories Weightage tab with numbered callouts"
-  />
-</Frame>
+## Category weightage
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Parameter tabs** | Switch between Categories Weightage, Custom Parameter, and Specialized Parameter. |
-| 2 | **Call Type · Department** | Choose which scorecard you are editing. |
-| 3 | **Total Score · Edit All** | Running total (must be **100/100**) and the button to edit all points. |
+Categories are the built-in scoring areas, such as **Call Opening**, **Closing**, **Communication**, **Hold Procedure**, **Listening**, **Personalisation**, **Probing**, **Responsibility**, **Tone** and **Upselling**. Your own **Custom Parameter** category appears here too.
 
-### Standard categories
+Each category shows how many parameters it contains and how many points it is worth. The weights must add up to **100** — the badge at the top shows the current total (for example **Total 100 / 100**).
 
-Xperia includes ten categories: **Call Opening**, **Closing**, **Communication**, **Hold Procedure**, **Listening**, **Personalisation**, **Probing**, **Responsibility**, **Tone**, and **Upselling**. Your custom parameters are grouped in their own **Custom Parameter** category.
+- Click a category to see its parameters.
+- Hover over **(i)** next to a parameter to see what it checks.
+- Set a category to **0** to stop scoring it.
 
-Each category contains parameters. For example, **Call Opening** contains _Self Introduction_, _Delayed Opening_, and _Assistance Offered_. Click **Category Parameters ▼** to expand a category, and hover the **ⓘ** icon to read a parameter's description.
-
-### Change the weightage
+### Change the weights
 
 <Steps>
-  <Step title="Choose the scorecard">
-    Select the **Call Type** and **Department** (callout 2).
+  <Step title="Choose the call type and department">
+    Use the **Call Type** and **Department** selectors at the top.
   </Step>
-  <Step title="Click Edit All">
-    Point fields become editable.
+  <Step title="Click Edit weights">
+    The weight boxes become editable.
   </Step>
-  <Step title="Assign points">
-    Enter points for each category and its parameters. Set a category to **0** to exclude it from scoring.
-  </Step>
-  <Step title="Balance to 100">
-    Adjust until **Total Score** reads **100/100**.
+  <Step title="Enter the new weights">
+    Type the points for each category. Make sure the total is exactly **100**.
   </Step>
   <Step title="Save">
-    Save your changes. The new weightage applies to calls scored from now on.
+    The new weights apply to calls scored from now on.
   </Step>
 </Steps>
 
-<Note>
-  Changing weightage does not re-score calls that were already processed.
-</Note>
-
 ## Custom parameters
 
-Custom parameters let you score behaviors specific to your business — a mandatory greeting, identity verification, a disclosure, upselling — without writing rules by hand. You describe the behavior, and Xperia's AI writes the full evaluation rule.
+Custom parameters are checks you write in plain language, specific to your business — for example _agent confirmed the delivery address_. They are scored on every call and count toward the total.
 
-<Frame caption="Custom Parameter tab">
-  <img
-    src="/images/guide-custom-parameters.jpg"
-    alt="Custom Parameter tab with numbered callouts"
-  />
-</Frame>
+The table lists each parameter with its **Display name**, **Data type** (**bool** for yes/no checks, **float** for partial marks), **Parameter cost** (per call minute), the **Departments** it applies to, and its **Description**. Use the pencil to edit a parameter, or the bin to delete it.
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Add Parameter** | Opens the wizard to create a new parameter. |
-| 2 | **Data Type · Parameter Cost** | **Boolean** (true/false) or **float** (a score from zero to full marks), and the extra cost per call minute. |
-| 3 | **Actions** | Delete (bin) or edit (pencil) the parameter. |
+### Add a custom parameter
 
-The **Departments** column shows where each parameter is scored (_Unassigned_ means the Default set), and **Description** shows the full rule — click the arrow to expand it.
+Click **Add parameter**. A four-step wizard opens:
 
-### Create a custom parameter
+<Steps>
+  <Step title="Describe it">
+    - **Parameter name** — a short, clear name, for example _Politeness_, _Greeting_ or _Issue Resolution_.
+    - **Mark it false if…** — describe the situations where the behavior should be considered negative and marks should be deducted.
+    - **Departments** — choose where the parameter is scored, or click **Select all**. Leave all unselected to add it to the **Default** set.
+    - **Check this on every call** — when on, every call is checked for this, even when the behavior wasn't needed. Click **When should I turn this on?** for guidance.
+  </Step>
+  <Step title="Review the cost">
+    See what the parameter will cost per call minute before you add it.
+  </Step>
+  <Step title="Set its weight">
+    Choose how many points the parameter is worth.
+  </Step>
+  <Step title="Done">
+    The parameter is added and is scored on calls from now on.
+  </Step>
+</Steps>
 
-The **Add Custom Parameter** wizard has four steps: **Create → Review → Weightage → Upload**.
+<Tip>
+  Write the **Mark it false if…** text the way you'd explain it to a new QA analyst. Clear, specific conditions give the most accurate scores. You can also start from a call report: click **Add a custom parameter →** below the scores.
+</Tip>
 
-<Frame caption="Add Custom Parameter — Create step">
-  <img
-    src="/images/guide-add-custom-parameter.jpg"
-    alt="Add Custom Parameter create step with numbered callouts"
-  />
-</Frame>
+## Specialized parameters
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Progress** | The four wizard steps. |
-| 2 | **Departments** | Where the parameter will be scored. Use **Select all**, or leave all unselected to add it to the Default set. |
-| 3 | **Parameter Name** | A short, clear name such as _Politeness_, _Greeting_, or _Issue Resolution_. |
-| 4 | **Mark this as false if…** | The negative behavior that should lose points, for example _the agent does not acknowledge the customer's frustration_. |
+The **Specialized parameters** tab holds **fatal incidents** (serious breaches that zero the score) and **trackers** (signals such as churn risk that don't affect the score). See [Specialized Parameters](/Pages/specializaParameters).
 
-Below these fields is **Track this in every call** (on by default). Keep it on only for behaviors that belong in **every** call, such as greeting the customer or reading a compliance statement. With it on, a call that didn't need the behavior can still lose points — for example, with _Empathy_ on, a customer who only asks for an order status is still checked for empathy.
+## Work codes
 
-Click **Next** to continue.
+A work code is the reason for each call — for example _wrong size shoe_ or _audio quality issue_. It appears on every call report and can be used in filters.
 
-<Frame caption="Add Custom Parameter — Review step">
-  <img
-    src="/images/guide-add-custom-parameter-review.jpg"
-    alt="Add Custom Parameter review step with numbered callouts"
-  />
-</Frame>
+**To open it:** in **Parameter settings**, click **Work codes**.
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Evaluation cost** | The extra charge per call minute for this parameter (for example _+\$0.000372_). |
-| 2 | **Summary tags** | Whether it is scored, its departments, and whether it is tracked in every call. The AI-generated **Description** appears below. |
-| 3 | **Create Parameter** | Saves the parameter and moves on. Click **Back** to change anything first. |
+Choose how work codes are assigned:
 
-Then complete the **Weightage** step — give the new parameter its points while keeping the total at 100 — and finish the wizard.
+| Method | How it works |
+| --- | --- |
+| **AI-generated** | The AI picks a short code from what the call is about. |
+| **Custom list** | You create your own list of codes, and the AI picks the best match for each call. |
 
-### Tips for writing good parameters
-
-<AccordionGroup>
-  <Accordion title="One behavior per parameter">
-    "Agent verified the customer's identity" is easy to score. "Agent was polite, verified identity, and offered help" mixes three checks — split it into three parameters.
-  </Accordion>
-
-  <Accordion title="Describe the failure">
-    The field is **Mark this as false if…**, so write the negative case: _the agent ends the call without asking if anything else is needed._
-  </Accordion>
-
-  <Accordion title="Quote exact wording">
-    If agents must say specific words (a greeting, company name, or disclosure), include them in the description.
-  </Accordion>
-
-  <Accordion title="Control the cost">
-    Every parameter adds a small per-minute cost. Assign parameters only to the departments that need them, and delete ones you no longer use.
-  </Accordion>
-</AccordionGroup>
-
-### Edit or delete a parameter
-
-- Click the **pencil** to edit the name, rule, or departments.
-- Click the **bin** to delete it. Deleted parameters are no longer evaluated; past scores are kept.
+<Note>
+  Reviewers can correct a call's work code from the report's edit mode. See [Edit a score](/Pages/callScoring#edit-a-score).
+</Note>

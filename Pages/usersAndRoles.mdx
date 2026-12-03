@@ -1,51 +1,82 @@
 ---
-title: "Users & Roles"
-description: "Invite teammates, assign roles, and control what each person can access."
+title: "Team & Access"
+description: "Invite teammates, assign roles and departments, give Live Call AI seats, and manage your departments."
 icon: "users"
 ---
 
-**User Management** is where admins invite teammates, assign roles, and remove access.
+**Team & access** controls who can sign in and what they can see. It has two pages: **Users & access** and **Departments**.
 
-**To open it:** in the sidebar, under **Configuration**, click **Users**.
+**To open it:** in the sidebar, under **Administration**, click **Team & access**.
 
-## Roles
+## Users & access
 
-Xperia has three roles:
+Who can sign in, their role, departments and Live Call AI seats.
 
-<CardGroup cols={3}>
-  <Card title="Admin" icon="user-shield">
-    Full access to dashboards and **all** settings, including users, billing, retention, and security.
-  </Card>
+### Summary tiles
 
-  <Card title="Primary" icon="user-tie">
-    Full access to dashboards and QA work, with limited settings.
-  </Card>
+| Tile | Meaning |
+| --- | --- |
+| **Users** | Everyone in your organization. |
+| **Admins · Managers · Agents** | How many users have each role. |
+| **Live seats** | Live Call AI seats in use, for example _Monitoring 0/3 · Assist 0/3_. |
 
-  <Card title="Secondary" icon="user">
-    Upload, view, and download only.
-  </Card>
-</CardGroup>
+### The user list
 
-<Frame caption="Role guide at the bottom of User Management">
-  <img
-    src="/images/guide-user-roles.jpg"
-    alt="Role permission table with numbered callout"
-  />
-</Frame>
+| Column | Description |
+| --- | --- |
+| **User** | Name and email (or username). |
+| **Role** | Admin, Manager or Agent. |
+| **Department** | The departments the user belongs to (**All** if not limited). |
+| **Status** | For example **Active**. |
+| **Monitoring** | Tick to give the user a [live monitoring](/Pages/liveCallAI) seat. |
+| **Assist** | Tick to give the user an [agent assist](/Pages/liveCallAI) seat. |
+| **Actions** | **Edit access** to change role, departments or seats; **Delete** to remove the user. |
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Role columns** | Admin, Primary, and Secondary, with a summary of each role's access. |
+Search by name or email, filter by role with **All roles**, and click **Refresh** to reload the list.
 
-### Permission matrix
+### Invite a user
 
-| Capability | Admin | Primary | Secondary |
+<Steps>
+  <Step title="Click Add user">
+    At the top-right. The **Add New User** dialog opens.
+  </Step>
+  <Step title="Enter the email address">
+    The invitation is sent to this address.
+  </Step>
+  <Step title="Enter the full name">
+    Type a name or pick an existing agent. This is how the user is shown, and they can't change it themselves.
+  </Step>
+  <Step title="Select a role">
+    **Admin**, **Manager** or **Agent**.
+  </Step>
+  <Step title="Choose a department (optional)">
+    Limit the user to a department.
+  </Step>
+  <Step title="Give an Agent Assist seat (optional)">
+    Tick **Give an Agent Assist seat and email the desktop app install link and setup guide** if the agent will use agent assist.
+  </Step>
+  <Step title="Click Add User">
+    The user receives an email invitation.
+  </Step>
+</Steps>
+
+## What each role can do
+
+| Role | Summary |
+| --- | --- |
+| **Admin** | Every page and every setting, billing included. |
+| **Manager** | Dashboards, scoring, Live Call AI and limited settings for their departments. |
+| **Agent** | Upload, their own calls, reports and live monitoring. An Admin can also give them the Dashboard. |
+
+| Capability | Admin | Manager | Agent |
 | --- | :-: | :-: | :-: |
-| Analytics Dashboard | ✅ | ✅ | — |
+| Analytics Dashboard | ✅ | ✅ | If an Admin gives it |
+| Advanced BI Dashboard | ✅ | ✅ | — |
 | Upload Calls | ✅ | ✅ | ✅ |
-| Call History | ✅ | ✅ | ✅ |
+| Call History | ✅ | ✅ | Own calls |
 | Scoring & Parameters | ✅ | ✅ | — |
-| Agent Reports | ✅ | ✅ | — |
+| Agent Reports | ✅ | ✅ | Own, view only |
+| Live Monitoring Report | ✅ | ✅ | Own calls |
 | Department Management | ✅ | ✅ | — |
 | Work Codes | ✅ | ✅ | — |
 | Report Mailing | ✅ | ✅ | — |
@@ -55,36 +86,19 @@ Xperia has three roles:
 | Data Retention Settings | ✅ | — | — |
 | Security Settings | ✅ | — | — |
 
-## Invite a user
-
-<Steps>
-  <Step title="Click Add User">
-    At the top right of User Management. The **Add New User** dialog opens.
-  </Step>
-  <Step title="Enter the email address">
-    The invitation is sent to this address.
-  </Step>
-  <Step title="Enter the full name">
-    Type a name or pick an existing agent. This is how the user is shown, and they can't change it themselves.
-  </Step>
-  <Step title="Select a role">
-    Admin, Primary, or Secondary.
-  </Step>
-  <Step title="Choose a department (optional)">
-    Assign the user to a department.
-  </Step>
-  <Step title="Click Add User">
-    The user receives an email invitation.
-  </Step>
-</Steps>
-
-## Manage users
-
-- The cards at the top show **Total Users** and the number of **Admins**, **Primary**, and **Secondary** users.
-- Search the **User Directory** by name or email.
-- Each user shows their **Role** and **Status** (for example _active_).
-- Click the **bin** to remove a user's access, or the **refresh** button to reload the list.
-
 <Tip>
-  Follow the principle of least privilege: QA analysts usually need **Primary**; team members who only upload calls need **Secondary**.
+  Follow the principle of least privilege: QA leads and supervisors usually need **Manager**; agents need **Agent**.
 </Tip>
+
+## Departments
+
+Departments are the teams in your organization — for example _Support_, _Sales_ or _Collections_. Each can have its own [parameters](/Pages/customParameters), [Live Call AI workflow](/Pages/liveCallAI#workflows) and rules.
+
+**To open it:** in **Team & access**, click **Departments**.
+
+| Element | Description |
+| --- | --- |
+| **Add department** | Create a new department. |
+| **Department · Parameters · Users** | Each department with how many parameters and users it has. |
+| **Parameters** | Opens the department's scorecard in [Parameter Settings](/Pages/customParameters). |
+| **Delete** | Removes the department. This can't be undone. |

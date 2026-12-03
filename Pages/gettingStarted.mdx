@@ -1,47 +1,63 @@
 ---
-title: "Quickstart"
-description: "Score your first call and find your way around Xperia in under five minutes."
+title: "Getting Started"
+description: "Score your first call, follow the setup checklist, and find every settings area from the Getting Started page."
 icon: "rocket"
 ---
 
-The **Getting Started** page is the first screen you see after signing in. It walks you through five essential steps and links to every settings area.
+The **Getting Started** page is the first screen you see after signing in. It greets you by name, walks your team through seven setup steps, shows what's new, and links to every settings area.
 
 **To open it:** click **Getting Started** at the top of the sidebar.
 
-<Frame caption="Getting Started page">
-  <img
-    src="/images/guide-getting-started.jpg"
-    alt="Getting Started page with numbered callouts"
-  />
-</Frame>
+## Get your team set up
 
-| # | Element | Description |
+The checklist on the left tracks your progress (for example _0 of 7 done_). Click a step to see what it does and a button that takes you there.
+
+| # | Step | What you do |
 | :-: | --- | --- |
-| 1 | **Try your first call** | Guided steps. Click a step to see what it does and a button that takes you there. |
-| 2 | **Upload a Call · Try a sample call** | Upload your own recording, or score a demo recording instantly. |
-| 3 | **What's New** | Recently released features such as Stereo Accuracy, Fatal Incidents & Trackers, Score Appeals, Bulk Download & Email, and the AI Assistant. |
+| 1 | **Upload a call** | Drop a recording and get an AI-scored QA report in minutes. Click **Upload a call**, or **Try a sample call** to score a demo recording instantly. |
+| 2 | **Read a call report** | Open the scored call in [Call Scoring](/Pages/callScoring) to see its score, summary, reasoning and suggestions. |
+| 3 | **See your analytics** | Open the [Dashboard](/Pages/dashboard) for scores, trends and agent performance. |
+| 4 | **Add your own parameters** | Teach Xperia to check something specific to your business. See [Parameter Settings](/Pages/customParameters). |
+| 5 | **Open Advanced BI** | Explore interactive drill-down reports in [Advanced BI](/Pages/advancedBI). |
+| 6 | **Set up Live Call AI** | Turn on live monitoring or agent assist in [Live Call AI Setup](/Pages/liveCallAI). |
+| 7 | **Watch live calls** | Follow live calls in [Live Monitoring](/Pages/liveMonitoring). |
 
-Further down the page, **Help & Resources** offers a **Guided Tutorial** video and **Configure your workspace** shortcuts to Department Management, Retention Period, Work Codes, Billing, Integrator, Report Mailer, Security, Audio Config, and User Management.
+## What's new
+
+The **What's new** panel on the right lists recently released features — for example **Live Call Analytics**, **Agent assist**, **Score appeals** and the **AI Assistant**. Click **Show all** to see the full list.
+
+## Configure Xperia (Admins)
+
+Below the checklist, **Configure Xperia** groups every settings area into cards. A tick shows the pages you have already opened, so you can see at a glance what is left to set up.
+
+| Card | Pages | See |
+| --- | --- | --- |
+| **Parameter settings** — what the AI looks for in every call | Parameters, Work codes | [Parameter Settings](/Pages/customParameters) |
+| **Source connectors** — how calls reach Xperia | Call integration, Audio, AI connectors | [Call Integration](/Pages/integrations), [Audio](/Pages/audioConfig), [AI Connectors](/Pages/aiConnectors) |
+| **Emails & alerts** — reports and alerts in the inbox | Emails & alerts | [Emails & Alerts](/Pages/Fatal_Alerts) |
+| **Team & access** — who can sign in and see what | Users & access, Departments | [Team & Access](/Pages/usersAndRoles) |
+| **Billing & usage** — balance, limits and plans | Billing & usage | [Billing & Usage](/Pages/billing) |
+| **Security & privacy** — sign-in rules and data kept | Security, Data retention | [Security & Privacy](/Pages/workspaceSettings) |
 
 ## Score your first call
 
 <Steps>
   <Step title="Upload a call">
-    Click **Upload a Call** and follow [Upload Calls](/Pages/callUpload) — or click **Try a sample call** to use a demo recording.
+    Click **Upload a call** and follow [Call Upload](/Pages/callUpload) — or click **Try a sample call** to use a demo recording.
   </Step>
-  <Step title="View the call report">
-    Click **View Call History** to open [Call Scoring](/Pages/callScoring). Open your call to see its score out of 100, summary, reasoning, and coaching suggestions.
+  <Step title="Read the call report">
+    Open [Call Scoring](/Pages/callScoring) and click your call to see its score out of 100, summary, reasoning and coaching suggestions.
   </Step>
-  <Step title="View call analytics">
-    Click **View Analytics** to open the [Dashboard](/Pages/dashboard) and see scores, trends, and agent performance.
+  <Step title="See your analytics">
+    Open the [Dashboard](/Pages/dashboard) to see scores, trends and agent performance.
   </Step>
-  <Step title="Create a custom parameter">
-    Teach Xperia to check something specific to your business. See [Scoring Parameters](/Pages/customParameters).
+  <Step title="Add your own parameters">
+    Teach Xperia to check something specific to your business. See [Parameter Settings](/Pages/customParameters).
   </Step>
 </Steps>
 
 <Tip>
-  Want calls to arrive automatically? Set up the [Integrator](/Pages/integrations) once and Xperia will fetch every call from your system.
+  Want calls to arrive automatically? Set up a [call integration](/Pages/integrations) once and every call from your phone system reaches Xperia on its own.
 </Tip>
 
 ## Recommended setup checklist
@@ -50,12 +66,14 @@ Complete these once, in order, to get the most accurate results:
 
 | # | Task | Where |
 | :-: | --- | --- |
-| 1 | Create your departments | [Workspace Settings → Departments](/Pages/workspaceSettings#departments) |
-| 2 | Invite your team | [Users & Roles](/Pages/usersAndRoles) |
-| 3 | Set stereo accuracy (if your calls are stereo) | [Audio Configuration](/Pages/audioConfig) |
-| 4 | Set category weightage per department | [Scoring Parameters](/Pages/customParameters#categories-weightage) |
-| 5 | Add custom parameters | [Scoring Parameters](/Pages/customParameters#custom-parameters) |
+| 1 | Create your departments | [Team & Access → Departments](/Pages/usersAndRoles#departments) |
+| 2 | Invite your team | [Team & Access → Users & access](/Pages/usersAndRoles) |
+| 3 | Set stereo accuracy (if your calls are stereo) | [Audio](/Pages/audioConfig) |
+| 4 | Set category weightage per department | [Parameter Settings](/Pages/customParameters#category-weightage) |
+| 5 | Add custom parameters | [Parameter Settings](/Pages/customParameters#custom-parameters) |
 | 6 | Add fatal incident conditions and trackers | [Specialized Parameters](/Pages/specializaParameters) |
-| 7 | Choose work codes | [Workspace Settings → Work Codes](/Pages/workspaceSettings#work-codes) |
-| 8 | Set up email reports and fatal alerts | [Reports & Alerts](/Pages/Fatal_Alerts) |
-| 9 | Connect your call system | [Integrations](/Pages/integrations) |
+| 7 | Choose work codes | [Parameter Settings → Work codes](/Pages/customParameters#work-codes) |
+| 8 | Set up email reports and alerts | [Emails & Alerts](/Pages/Fatal_Alerts) |
+| 9 | Connect your call system | [Call Integration](/Pages/integrations) |
+| 10 | Set spending limits | [Billing & Usage](/Pages/billing#spending-limits) |
+| 11 | Turn on two-factor authentication and set data retention | [Security & Privacy](/Pages/workspaceSettings) |

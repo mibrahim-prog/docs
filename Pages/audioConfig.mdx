@@ -1,67 +1,41 @@
 ---
-title: "Audio Configuration"
-description: "Turn on stereo accuracy so the agent and the customer are scored on their own audio channels."
-icon: "volume-high"
+title: "Audio"
+description: "Tell Xperia how your recordings are made — mono or stereo, and which channel is the agent — for more accurate scoring."
+icon: "waveform-lines"
 ---
 
-Many call systems record in **stereo** — the agent on one channel and the customer on the other. When Xperia knows which channel belongs to the agent, it scores each speaker separately, so the agent's score is never affected by something the customer said.
+The **Audio** page tells Xperia how your recordings are made, for more accurate scoring.
 
-**To open it:** in the sidebar, under **Configuration**, click **Audio Config**.
+**To open it:** in the sidebar, under **Configure**, click **Source connectors**, then **Audio**. You can also click **Change** next to the stereo status on [Call Upload](/Pages/callUpload).
 
-<Frame caption="Scoring accuracy page">
-  <img
-    src="/images/guide-audio-config.jpg"
-    alt="Audio Config page with numbered callouts"
-  />
-</Frame>
+## Stereo accuracy
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Stereo accuracy toggle** | Turns per-channel scoring on or off. |
-| 2 | **Which channel is the agent on?** | Choose **Left** or **Right**. Click **Play a sample** to compare. |
+**Stereo accuracy** is a paid option. When the agent and the customer are recorded on separate channels (stereo), Xperia knows exactly who said what — so the agent is never scored on something the customer said.
 
-## Turn on stereo accuracy
+| Setting | Description |
+| --- | --- |
+| **Which channel is the agent on?** | **Left channel** or **Right channel**. |
+| **View pricing** | Shows the cost of stereo accuracy. |
+| **Play a sample** | Plays an example so you can hear the difference. |
+| **Save changes** | Applies the setting. |
+
+When stereo accuracy is off, calls are treated as single-channel (mono).
 
 <Steps>
-
-  <Step title="Confirm your recordings are stereo">
-
-    Ask your telephony provider, or open a recording in any audio editor — stereo files show two separate waveforms.
-
+  <Step title="Check how your phone system records calls">
+    Ask your telephony team whether recordings are stereo, and which channel carries the agent.
   </Step>
-
-  <Step title="Turn on Stereo accuracy">
-
-    Switch the toggle on (callout 1).
-
+  <Step title="Choose the agent's channel">
+    Select **Left channel** or **Right channel**.
   </Step>
-
-  <Step title="Select the agent's channel">
-
-    Choose **Left** or **Right** (callout 2).
-
+  <Step title="Click Save changes">
   </Step>
-
 </Steps>
 
-Your setting is shown on the [Upload Calls](/Pages/callUpload) page (for example _Stereo on — agent on the left channel_), with a **Change** link back to this page.
-
-## Good to know
-
-<CardGroup cols={2}>
-  <Card title="Paid feature" icon="dollar-sign">
-    Scoring each channel separately takes extra processing, so stereo calls cost more. Click **View pricing** on the page for current rates.
-  </Card>
-
-  <Card title="Applies going forward" icon="clock-rotate-left">
-    The setting applies to calls uploaded or imported from now on. Existing scores are unchanged.
-  </Card>
-</CardGroup>
-
-<Warning>
-  If the wrong channel is selected, the agent will be scored on the customer's words. If scores look unusual after enabling stereo, check the channel first.
-</Warning>
-
 <Note>
-  Mono recordings (a single channel) don't need this setting — leave it off.
+  The setting applies to calls uploaded or imported **from now on**. Scores for existing calls are unchanged.
 </Note>
+
+<Tip>
+  If agents are being scored on what the customer said, the channel is probably swapped — select the other channel.
+</Tip>

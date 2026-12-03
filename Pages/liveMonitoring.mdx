@@ -1,0 +1,79 @@
+---
+title: "Live Monitoring"
+description: "See what needs your attention on live calls: fatal mistakes, alerts, missed script steps and the agents to coach."
+icon: "tower-broadcast"
+---
+
+**Live Monitoring** shows what needs your attention on calls checked live by [Live Call AI](/Pages/liveCallAI). The red badge next to it in the sidebar counts unread alerts.
+
+**To open it:** in the sidebar, under **Calls**, click **Live Monitoring**.
+
+<Note>
+  Live Monitoring shows calls only when live monitoring is turned on and agents have a **Monitoring** seat. See [Live Call AI Setup](/Pages/liveCallAI). Agents see only their own calls.
+</Note>
+
+At the top-right, choose the period (for example **Last 7 days**), click **Export** to download the data, or **Refresh** to reload. Use the **Agent** and **Dept** filters to narrow the view.
+
+The page has three tabs: **Overview**, **Needs attention** and **All calls**.
+
+## Overview
+
+### Summary tiles
+
+| Tile | Meaning |
+| --- | --- |
+| **Calls monitored** | Calls checked live in the period, with the change against the previous period. |
+| **Average score** | Average live score, against the 80% target. |
+| **Fatal** | Calls with a fatal mistake, and how many you haven't opened yet. |
+| **Alerts** | Calls that triggered an alert, and how many you haven't opened yet. |
+| **Script followed** | Share of required script steps that were done. |
+
+### Charts
+
+| Chart | What it shows |
+| --- | --- |
+| **Day by day** | Calls monitored each day, with fatal and alerts, and the average score below. |
+| **What goes wrong most** | Fatal mistakes, alerts and wrong information, ranked by how many calls they affected — for example _The customer mentions cancelling the service_. Click a row to see those calls. |
+| **Script steps missed most** | Required script steps, with the share of calls where they were missed. |
+| **Agents to coach** | Agents with the lowest average score first, with their fatal and alert counts. Click an agent to see their calls. |
+
+## Needs attention
+
+A feed of fatal mistakes and alerts, newest first and grouped by day. Each item shows whether it is a **Fatal** or an **Alert**, the rule that was broken, the agent, department and time. Click **Open report** to open the call.
+
+| Control | What it does |
+| --- | --- |
+| **Type** | Show all types, only fatal, or only alerts. |
+| **Unread only** | Hide items you have already opened. |
+| **Mark all as read** | Clears the unread count. |
+
+## All calls
+
+Every monitored call in the period.
+
+| Column | Description |
+| --- | --- |
+| **Agent · Department** | Who handled the call. |
+| **Call** | When it happened and how long it lasted. |
+| **Score** | The live score. |
+| **Found** | What was detected — for example _1 fatal_, _1 alert_ or _1 wrong info_. |
+| **Review** | **New**, **Viewed** or **Reviewed**. |
+| **Actions** | **Report** opens the live call report; **Log** opens its call log. |
+
+Turn on **Flagged only** to show just the calls with something found.
+
+## The live call report
+
+The header shows the score, agent, badges such as **Fatal** or **Reviewed**, the department, time, duration, **customer mood** and the call ID. When a fatal mistake sets the score to zero, Xperia explains it — for example _Score is 0 because of a fatal mistake. Without it: 60% (5 of 7 script steps)_.
+
+Click **Download report** for a PDF, or **View call log**. The report has three tabs:
+
+| Tab | What it shows |
+| --- | --- |
+| **Report** | **What went wrong** — fatal mistakes (with the agent's words) and missed script steps. Click a time to jump to that moment in the transcript. **Script steps** — each step and when it was done. **Agent assist** — how many hints were shown, used and ignored. |
+| **Transcript** | The conversation, line by line, with timestamps for the agent and the customer. |
+| **Call log** | Everything the system recorded, in order: call started, script steps done, hints shown (used or not used), fatal detected, customer mood, and call ended. Use **Show** to filter events, and **Download PDF** to save it. |
+
+<Tip>
+  Want an email the moment a live call breaks a rule? Set up [Live call alerts](/Pages/Fatal_Alerts#live-call-alerts). The bell icon at the top-right also shows unread live alerts.
+</Tip>

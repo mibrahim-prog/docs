@@ -1,90 +1,80 @@
 ---
-title: "Reports & Alerts"
-description: "Automatically email monthly agent reports, daily call reports, and instant fatal incident alerts."
+title: "Emails & Alerts"
+description: "Choose which emails Xperia sends — agent reports, daily call reports, fatal alerts and live call alerts — and who receives them."
 icon: "envelope"
 ---
 
-**Mail Config** opens **Reports Subscriptions**, where you choose which reports Xperia emails automatically and who receives them. Manual downloads remain available in [Agent Reports](/Pages/agentReports) and [Call Scoring](/Pages/callScoring).
+**Emails & alerts** controls which emails Xperia sends, and who gets them.
 
-**To open it:** in the sidebar, under **Configuration**, click **Mail Config**.
+**To open it:** in the sidebar, under **Configure**, click **Emails & alerts**.
 
-<Frame caption="Reports Subscriptions page">
-  <img
-    src="/images/guide-report-subscriptions.jpg"
-    alt="Reports Subscriptions page with numbered callouts"
-  />
-</Frame>
+The page has four tabs:
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Report tabs** | **Agent Reports** (\$1/mo), **Call Reports** (Free), and **Fatal Alerts** (Free). |
-| 2 | **Download sample report** | Free preview of the selected report. |
-| 3 | **Add Agent** | Register an agent to receive reports by email. |
+| Tab | What it sends | Price |
+| --- | --- | --- |
+| **Agent reports** | A monthly performance report for each agent. | \$1 per report |
+| **Call reports** | A daily per-call scoring report. | Free |
+| **Fatal alerts** | An email for every uploaded call with a fatal incident. | Free |
+| **Live call alerts** | An email when a live call breaks a rule or triggers an alert. | Free |
 
-## Report types
+## Agent reports
 
-<Tabs>
-  <Tab title="Agent Reports">
-    **Monthly Agent Performance Report** — a branded multi-page PDF for each agent, including:
+The monthly agent performance report is sent to each agent and the people you add. Each report costs \$1.00 the first time it is generated, by auto-email or manual download. Re-sends and re-downloads are free. Click **Download sample** to see an example.
 
-    - Parameter-wise scoring across all calls
-    - Month-over-month performance trends
-    - Strengths, gaps, and a coaching playbook
+## Call reports
 
-    **Cost:** \$1.00 per report the first time it is generated (by email or manual download). Re-sends and re-downloads are free.
-  </Tab>
-  <Tab title="Call Reports">
-    **Daily Call Scoring Report** — a per-call PDF emailed automatically every morning, including:
+A daily call scoring report — a per-call PDF with the QA scorecard, AI summary and coaching suggestions — emailed every morning at no cost.
 
-    - The full 10-category QA scorecard
-    - AI summary, suggestions, and reasoning
+## Manage recipients (Agent reports and Call reports)
 
-    **Cost:** free.
-  </Tab>
-  <Tab title="Fatal Alerts">
-    **Fatal Incident Alerts** email the call's report and summary **the moment** a call is scored as a fatal incident.
+Both tabs use the same recipient list. Each row shows an agent, the email the report goes to, and any **Cc** addresses.
 
-    1. Turn on the **Fatal Incident Alerts** toggle.
-    2. Under **Recipients (To)**, type an email address and click **\+**. Repeat for additional recipients.
-    3. Optionally add **CC Recipients** the same way.
-    4. Click **Save changes**.
+| Control | What it does |
+| --- | --- |
+| **Search agents** | Find an agent in the list. |
+| **Add agent** | Add an agent and choose who receives their report. |
+| **Edit recipients** | Change the agent's email and **Cc** list. |
+| **On / Off switch** | Pause or resume emails for that agent. |
+| **Delete** | Remove the agent from the list. |
+| **Select all** | Select every agent at once. |
 
-    Use the pencil next to an address to edit it, or **×** to remove it.
+<Steps>
+  <Step title="Click Add agent">
+    On the **Agent reports** or **Call reports** tab.
+  </Step>
+  <Step title="Choose the agent and recipients">
+    Enter the email address the report goes to, and add managers or team leads in **Cc**.
+  </Step>
+  <Step title="Save">
+    Make sure the agent's switch is **On**.
+  </Step>
+</Steps>
 
-    **Cost:** free.
-  </Tab>
-</Tabs>
+## Fatal alerts
 
-## Agent email settings
+An email for every uploaded call with a [fatal incident](/Pages/specializaParameters#fatal-incidents).
 
-The **Agent Email Settings** table at the bottom of the page controls which agents receive reports and where they're sent.
+<Steps>
+  <Step title="Open the Fatal alerts tab">
+  </Step>
+  <Step title="Turn Alerts on">
+  </Step>
+  <Step title="Add recipients">
+    Add addresses in **To** and, optionally, **Cc**.
+  </Step>
+  <Step title="Click Save">
+  </Step>
+</Steps>
+
+## Live call alerts
+
+Alert emails for calls monitored with [Live Call AI](/Pages/liveCallAI). Set them per department.
 
 | Column | Description |
 | --- | --- |
-| **Agent** | The agent the reports are about. |
-| **Recipients** | Addresses that receive the reports; the primary address is labelled _Main_. |
-| **Daily (Call Reports)** | Toggle on to email the agent's call reports every morning. |
-| **Monthly (Agent Reports)** | Toggle on to email the monthly performance report. |
-| **Actions** | Edit (pencil) or remove (bin). |
+| **Calls from** | **All departments**, or a specific department. Shows when the rule was last changed. |
+| **Send to** | Who receives the email. |
+| **Email when** | **A workflow alert fires** and/or **A fatal rule is broken**. |
+| **On** | Turns the rule on or off. |
 
-### Add an agent
-
-<Frame caption="Add New Agent dialog">
-  <img
-    src="/images/guide-mail-add-agent.jpg"
-    alt="Add New Agent dialog with numbered callouts"
-  />
-</Frame>
-
-| # | Field | Description |
-| :-: | --- | --- |
-| 1 | **Agent Name** | Type a name or choose an agent from the list. |
-| 2 | **To (Agent Email)** | The main recipient, usually the agent. |
-| 3 | **CC Recipients** | Additional recipients such as a team lead or QA manager. Type an address and click **\+**. |
-| 4 | **Add Agent** | Saves the agent. |
-
-After adding the agent, use the **Daily** and **Monthly** toggles in the table to choose which reports they receive.
-
-<Tip>
-  Use the **Search agents** box above the table to find an agent quickly.
-</Tip>
+Click **Add department** to give a department its own recipients. Alerts themselves are defined in each department's [workflow](/Pages/liveCallAI#workflows).

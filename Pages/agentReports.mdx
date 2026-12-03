@@ -1,78 +1,58 @@
 ---
-title: "Agent Reports"
-description: "Generate branded monthly performance reports for each agent to support coaching and reviews."
-icon: "file-chart-column"
+title: "Reports"
+description: "Generate monthly PDF performance reports for each agent, and download your organization's monthly report."
+icon: "file-lines"
 ---
 
-**Reports** creates a monthly **Agent Performance Report** for any agent — a branded, multi-page PDF with parameter-level scoring, month-over-month trends, strengths and gaps, and a coaching playbook.
+The **Reports** page has two tabs: **Agent reports** and **Monthly reports**.
 
-**To open it:** in the sidebar, under **Operations**, click **Reports**.
+**To open it:** in the sidebar, under **Calls**, click **Reports**.
 
-<Frame caption="Agent Reports page">
-  <img
-    src="/images/guide-agent-reports.jpg"
-    alt="Agent Reports page with numbered callouts"
-  />
-</Frame>
+## Agent reports
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Month selector** | Choose the reporting month. The current month is marked _(Partial)_. |
-| 2 | **Monthly Report Subscription** | Must be **Enabled** before you can generate reports. |
-| 3 | **Download · Generate (\$1)** | Generate a report for an agent, or download one that's already generated. |
-| 4 | **Sample Report** | Preview the report layout. Click **Download sample** for a free PDF. |
+A monthly performance report for each agent, as a PDF. Agents see only their own reports.
 
-The page also shows **Total Agents**, the number of reports **generated** for the selected month, and a searchable table of every agent with their department and **Report Status** (_Not generated_ or _Generated_ with a date and time).
+| Element | Description |
+| --- | --- |
+| **Report month** | The month to report on. The current month is marked **(partial)**: its report covers the 1st of the month up to today, and a banner reminds you to generate it again later for more data. |
+| **Agents** | How many agents you have. |
+| **Reports for the month** | How many agents already have a report for the selected month (for example _2 of 160_). |
+| **Search agent, ID or department** | Find an agent quickly. |
+| **Refresh status** | Reloads the report status for every agent. |
+| **Agent · Department · Report** | Each agent with their report status (for example **Not generated**). |
+| **Generate** | Creates the agent's report for the selected month. |
+| **Sample report → Download sample** | Download an example report to see what's included. |
 
-## Generate a report
+### Generate an agent report
 
 <Steps>
-  <Step title="Choose the month">
-    Use the month selector in the top-right corner.
+  <Step title="Choose the report month">
+    Pick a month in **Report month**.
   </Step>
   <Step title="Find the agent">
-    Search by agent name, ID, or department, or page through the table.
+    Search by agent name, ID or department.
   </Step>
-  <Step title="Generate">
-    Click **Generate (\$1)** in the agent's row. The status changes to **Generated**.
+  <Step title="Click Generate">
+    In the confirm step you can also add **live call monitoring** — a page about the agent's live calls.
   </Step>
-  <Step title="Download">
-    Click **Download** to save the PDF.
+  <Step title="Download and share">
+    Download the PDF. After downloading, you can email it to the agent and add other people in **Cc**.
   </Step>
 </Steps>
 
-<Info>
-  **Partial month:** for the current month, a banner shows which days are included (for example _November 1 – 5_). Click **Generate** again later to get an updated report.
-</Info>
+### Cost
 
-## Pricing
-
-| Action | Cost |
-| --- | --- |
-| Generate a report for an agent and month | **\$1.00** |
-| Download a report you already generated | **Free** |
-| Regenerate the current month with newer data | **\$1.00** each time |
-
-## What's inside the report
-
-<CardGroup cols={2}>
-  <Card title="Overall score" icon="gauge">
-    The agent's average score for the month.
-  </Card>
-
-  <Card title="Parameter-wise scoring" icon="list-check">
-    Performance on every parameter across all calls.
-  </Card>
-
-  <Card title="Month-over-month trends" icon="chart-line">
-    How the agent is improving over time.
-  </Card>
-
-  <Card title="Coaching playbook" icon="graduation-cap">
-    Strengths, gaps, and recommended next steps.
-  </Card>
-</CardGroup>
+- Each report costs **\$1** the first time it is generated.
+- Downloading it again is **free**.
+- In the current month you can regenerate a report for data up to today, at **\$1** each time.
 
 <Tip>
-  Prefer to receive these automatically? Add the agent under **Agent Email Settings** in [Reports & Alerts](/Pages/Fatal_Alerts) and turn on **Monthly (Agent Reports)**.
+  To send agent reports automatically every month, set them up in [Emails & Alerts → Agent reports](/Pages/Fatal_Alerts#agent-reports).
 </Tip>
+
+## Monthly reports
+
+Your organization's report for each month — the same PDF Xperia emails you.
+
+- Reports are listed by year and month, with the number of calls and pages (for example _9,104 calls · 21 pages_). The latest report is marked **New**.
+- Select a month to preview it, then click **Open in new tab** or **Download PDF**.

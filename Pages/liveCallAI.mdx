@@ -1,0 +1,169 @@
+---
+title: "Live Call AI Setup"
+description: "Set up live monitoring and agent assist: products and seats, workflows, monitoring rules, knowledge base and connections."
+icon: "headset"
+---
+
+**Live Call AI** is two products that listen to calls as they happen. Set one up, then turn it on.
+
+| Product | What it does |
+| --- | --- |
+| **Live monitoring** | Checks calls against your script and rules, and alerts managers. Results appear in [Live Monitoring](/Pages/liveMonitoring). |
+| **Agent assist** | Shows agents what to say and looks up answers from your knowledge base and systems during the call. |
+
+**To open it:** in the sidebar, under **Configure**, click **Live Call AI setup**.
+
+Live Call AI setup has five pages:
+
+| Page | What you set up |
+| --- | --- |
+| [Overview](#overview) | Products, seats, turn on |
+| [Workflows](#workflows) | Script, rules, situations |
+| [Monitoring rules](#monitoring-rules) | Which calls, scoring, recording |
+| [Knowledge base](#knowledge-base) | Policies agents get answers from |
+| [Connections](#connections) | Your systems to look things up in |
+
+<Note>
+  Agents use Live Call AI through the **Xperia desktop app** for Windows. Click **Download the desktop app · Windows** on the Overview page. When you invite an agent with an Agent Assist seat, Xperia emails them the install link and setup guide.
+</Note>
+
+## Overview
+
+Each product has its own card:
+
+| Element | Description |
+| --- | --- |
+| **On / Off** | Whether the product is running, and who turned it off and when. Click **Turn on** to start it. Turning a product off stops checking calls but keeps workflows and seats. |
+| **Agents** | Agents with a seat out of the seats you have (for example _0 of 3_). |
+| **Price per call minute** | What each monitored minute costs. |
+| **This month** | Minutes used and cost so far this month. |
+| **Paid until** | When the current period ends. |
+| **Setup** | A checklist of what the product needs. |
+| **Choose agents** | Give agents a seat. You can also do this in [Team & Access](/Pages/usersAndRoles). |
+| **Edit workflows** | Opens [Workflows](#workflows). |
+
+Setup checklist for each product:
+
+| Live monitoring | Agent assist |
+| --- | --- |
+| A checklist or fatal rules in a workflow | Situations in a workflow |
+| At least one document in the knowledge base | At least one document in the knowledge base |
+| Someone to email alerts to | A connection to your systems (optional) |
+
+<Tip>
+  **Spending limits** on [Billing & Usage](/Pages/billing#spending-limits) stop a resource before it overspends. Set limits for **Live monitoring** and **Agent assist** before turning them on.
+</Tip>
+
+### Turn on Live Call AI
+
+<Steps>
+  <Step title="Write a workflow">
+    Add your call script, rules and fatal mistakes — and situations for agent assist. See [Workflows](#workflows).
+  </Step>
+  <Step title="Add knowledge base documents">
+    Upload your policies and guides. See [Knowledge base](#knowledge-base).
+  </Step>
+  <Step title="Choose who gets alerts">
+    Set up [Live call alerts](/Pages/Fatal_Alerts#live-call-alerts).
+  </Step>
+  <Step title="Give agents seats">
+    Click **Choose agents**, or tick **Monitoring** / **Assist** in [Team & Access](/Pages/usersAndRoles).
+  </Step>
+  <Step title="Install the desktop app">
+    Agents install the Xperia desktop app for Windows and sign in.
+  </Step>
+  <Step title="Click Turn on">
+    Calls from agents with a seat are now checked live.
+  </Step>
+</Steps>
+
+## Workflows
+
+A workflow defines what calls are checked against, and what agents see. There is **one workflow per department**; agents with no department use **Default**.
+
+At the top, choose the **Department**. The bar shows when the workflow was last saved, by whom, and its version. Click **Save workflow** after making changes.
+
+### Set up from documents
+
+Don't want to start from scratch? Click **Set up from documents**, choose a department, and upload your SOPs, call script and policies. The AI drafts the call script, rules and agent assist situations from them, and tells you what's missing. Under **More** you can also **Paste your SOP text** or **Import from QuickTalk**.
+
+### Call script
+
+The stages every call in the department should go through — for example _Greeting_, _Verify the customer_, _Understand the problem_, _Resolve or explain the next step_, _Offer further help_ and _Closing_.
+
+| Column / control | Description |
+| --- | --- |
+| **Stage** | The stage name and what the agent should do. |
+| **Example line** | A sample sentence the agent could say. |
+| **Rules** | **Required** or **Optional**, and when it should happen (for example _At the start of the call_ or _At the end of the call_). |
+| **Actions** | Switch a stage on or off, move it up or down, delete it, or click **Edit**. |
+| **Agents must follow this order** | Tick if stages must happen in the order listed. |
+| **Also check uploaded calls** | Also check uploaded calls against this script (paid, per minute). |
+| **Paste your script · Add stage** | Paste a whole script to turn into stages, or add one stage at a time. |
+
+### Rules, fatal mistakes and alerts
+
+| Section | Description | Add with |
+| --- | --- | --- |
+| **Every call must** | Things that must happen on every call — for example _give a ticket number whenever an issue cannot be solved on the call_. | **\+ Add a rule** |
+| **Fatal if the agent** | Serious mistakes that make the call fatal — for example _asks the customer for their password_. | **\+ Add a fatal** |
+| **Alert when** | Situations managers should hear about at once — for example _customer threatens legal action_ or _customer wants to cancel_. Choose **who is emailed** for each. | **\+ Add an alert** |
+
+### Agent assist situations
+
+When this happens on a call, show the agent this.
+
+| Column | Description |
+| --- | --- |
+| **Situation** | What triggers the hint — for example _When a customer asks how much balance they have left_. |
+| **Show the agent** | What the agent should do or say. |
+| **Uses** | The [connection](#connections) agent assist uses to look up the answer, if any. |
+
+Click **Add situation** to add one, or **Edit** to change it.
+
+## Monitoring rules
+
+Which calls are monitored live, and what happens to them after. Each tab has a **How it works** note. Use the **Agent** and **Department** filters to find a rule; **the most specific setting wins** — an agent's own rule beats their department's.
+
+| Tab | What it controls |
+| --- | --- |
+| **Which calls are monitored** | With no rule, every call of an agent with a seat is monitored. A department rule covers its agents; an agent's own rule wins. Calls not picked are not monitored, kept or charged. Click **Add rule** to add one. |
+| **Score on Xperia** | After a monitored call ends, upload it to Xperia and score it like any uploaded call. It then shows in [Call Scoring](/Pages/callScoring) and is charged like an upload. Set per department (or **All departments**). |
+| **Record calls** | Keep the audio of monitored calls so it can be played from the call log. Recordings are deleted after the live call recordings period in [Data retention](/Pages/workspaceSettings#data-retention). |
+| **AI Assistant** | One switch for the whole organization: let the [AI Assistant](/Pages/aiAssistant) answer from live calls too. When off, it answers from uploaded calls only. |
+
+## Knowledge base
+
+The policies and guides that live monitoring and agent assist answer from.
+
+| Control | What it does |
+| --- | --- |
+| **Add document** | Upload a document — for example a call script, SOP, billing policy, product FAQ or escalation contacts (PDF, Word, text, Markdown or CSV). |
+| **Import from QuickTalk** | Bring in documents from QuickTalk. |
+| **Try a question** | Ask a question (optionally for one department) to check what answer agents would get. |
+| **Documents** | Each document with the departments that use it, when it was added and by whom. **Download** or **Delete** it. |
+
+<Tip>
+  Keep documents short and focused — one topic per document. Use **Try a question** after uploading to check the answers.
+</Tip>
+
+## Connections
+
+Your systems that agent assist can look things up in during a call — for example a customer's balance or ticket status. Only an organization **Admin** can change connections; others see them read-only.
+
+### APIs
+
+What agent assist can ask your systems.
+
+| Column | Description |
+| --- | --- |
+| **Name** | The API's name, and what it needs (for example _needs client id_). |
+| **Request** | The method and address, for example _POST https://…_ |
+| **Signs in with** | The credential it uses. |
+| **Actions** | **Test** the API, **Edit** or **Delete** it. |
+
+Click **Add API** to add one, or **Import from QuickTalk**.
+
+### Credentials
+
+API keys and tokens your APIs sign in with. They are stored encrypted, and secrets are never shown again after saving. Each credential shows its type (for example **Bearer token**), the last characters of the secret, and how many APIs use it. Click **Add credential** to add one.

@@ -19,36 +19,40 @@
         ]
       },
       {
-        "group": "Analytics",
+        "group": "Insights",
         "pages": [
           "Pages/dashboard",
+          "Pages/advancedBI",
           "Pages/aiAssistant"
         ]
       },
       {
-        "group": "Call Operations",
+        "group": "Calls",
         "pages": [
           "Pages/callUpload",
           "Pages/callScoring",
+          "Pages/liveMonitoring",
           "Pages/agentReports"
         ]
       },
       {
-        "group": "Scoring Setup",
+        "group": "Configure",
         "pages": [
           "Pages/customParameters",
-          "Pages/specializaParameters"
+          "Pages/specializaParameters",
+          "Pages/liveCallAI",
+          "Pages/integrations",
+          "Pages/audioConfig",
+          "Pages/aiConnectors",
+          "Pages/Fatal_Alerts"
         ]
       },
       {
-        "group": "Configuration",
+        "group": "Administration",
         "pages": [
-          "Pages/integrations",
-          "Pages/Fatal_Alerts",
-          "Pages/audioConfig",
-          "Pages/workspaceSettings",
           "Pages/usersAndRoles",
-          "Pages/billing"
+          "Pages/billing",
+          "Pages/workspaceSettings"
         ]
       },
       {

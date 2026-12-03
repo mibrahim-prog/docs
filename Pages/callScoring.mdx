@@ -1,182 +1,160 @@
 ---
 title: "Call Scoring & Call Reports"
-description: "Find scored calls, open their QA reports, correct scores, handle appeals, and export reports in bulk."
+description: "Find every scored call, open its report, edit scores, answer agent appeals, and export reports one at a time or in bulk."
 icon: "list-check"
 ---
 
-**Call Scoring** lists every call Xperia has processed. From here you can search and filter calls, open a call's full QA report, review or correct its score, respond to appeals, and download or email reports in bulk.
+**Call Scoring** lists every scored call. Open one to read its report, review it, or answer an appeal.
 
-**To open it:** in the sidebar, under **Operations**, click **Call Scoring**.
+**To open it:** in the sidebar, under **Calls**, click **Call Scoring**.
 
-## The Call Scoring page
+<Note>
+  Agents see only their own calls. Admins and Managers see every call they have access to.
+</Note>
 
-<Frame caption="Call Scoring page">
-  <img
-    src="/images/guide-call-scoring.jpg"
-    alt="Call Scoring page with numbered callouts"
-  />
-</Frame>
+## Status tiles
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Filters · Bulk Download · Refresh** | Filter the list, export reports in bulk, or reload newly scored calls. |
-| 2 | **Status counters** | How many calls are in each review state. |
-| 3 | **Call list** | One row per call. Click a row to open its report. |
+The tiles at the top count your calls by status. Click a tile to show only those calls; click it again (or **Clear all**) to show everything.
 
-### Status counters
-
-| Status | Meaning |
+| Tile | Meaning |
 | --- | --- |
-| **Total** | All calls in the current view. |
-| **New** | Scored, but the report has not been opened yet. |
+| **Total** | Every scored call. |
+| **New** | Scored, but nobody has opened the report yet. |
 | **Viewed** | The report has been opened. |
-| **Reviewed** | A reviewer clicked **Mark as Reviewed**. |
-| **Updated** | A reviewer edited the score or details after scoring. |
-| **Appealed for Review** | The agent has appealed the score. |
-| **Appeal Resolved** | An admin has responded to the appeal. |
+| **Reviewed** | A reviewer has checked the report and clicked **Mark as reviewed**. |
+| **Updated** | A reviewer has edited the scores. |
+| **Appealed for review** | The agent has appealed the score and is waiting for a reply. |
+| **Appeal resolved** | A reviewer has responded to the appeal. |
 
-### Call list columns
+## The call list
 
 | Column | Description |
 | --- | --- |
-| **File Name** | Name of the recording (masked if [Hide File Name Display](/Pages/workspaceSettings#security) is on). |
-| **Agent Name** | Agent assigned to the call, or "--" if none. |
-| **Recording Time & Date** | When the call took place. |
-| **Completion Time & Date** | When Xperia finished scoring it. |
-| **Duration(s)** | Length of the call. |
-| **Obtained Score** | Points earned. Shows **Fatal Incident** in red when a fatal condition was detected. |
-| **Total** | Maximum points available. |
-| **Status** | Review status, or **Error while processing!** if scoring failed. |
+| **File** | The recording's file name. Part of it is masked if **Hide file names** is on in [Security & Privacy](/Pages/workspaceSettings#security). |
+| **Agent** | The agent on the call. |
+| **Recorded** | When the call was recorded. |
+| **Completed** | When Xperia finished scoring it. |
+| **Duration** | Length of the call. |
+| **Obtained score** | Points earned. Shows **Fatal incident** if a fatal condition was found. |
+| **Total** | Points available (usually 100). |
+| **Status** | New, Viewed, Reviewed or Updated — plus an appeal badge if the call was appealed. |
 
-## Filter and search calls
+Use **Previous / Next** or the page numbers at the bottom to move through the list, and the refresh button at the top-right to reload it.
 
-Click **Filters** to open the **Filter By** panel. Choose your options, then click **Apply Filters**. **Clear All** resets the panel.
+## Filters
 
-<Frame caption="Filter By panel">
-  <img
-    src="/images/guide-call-scoring-filters.jpg"
-    alt="Call Scoring filter panel with numbered callouts"
-  />
-</Frame>
+Click **Filters** to open the filter panel. Applied filters appear as chips above the list; click **×** on a chip to remove it.
 
-| # | Option | Choices |
-| :-: | --- | --- |
-| 1 | **Search By** | File Name or Agent Name |
-| 2 | **Call Type** | Human or AI Calls |
-| 3 | **Status** | All Statuses, or a single status |
-| 4 | **Apply Filters / Clear All** | Apply your choices, or reset them |
-
-Scroll down in the panel for more options:
-
-| Option | Choices |
+| Filter | Options |
 | --- | --- |
-| **Sort By** and **Order** | For example Completion Time, Descending or Ascending |
-| **Date Filter** | Choose the date field (for example Recording Time), then **None**, **Single** date, or a **Range** |
-| **Call Flag** | None, Fatal Call, or Dead Call |
-| **Specialized Parameter** | Only calls flagged by a specific tracker |
-| **Appealed for Review** | Only calls an agent has appealed |
-| **Appeal Resolved** | Only appeals an admin has responded to |
+| **Search by** | **File name** or **Agent name**, then type an exact value. |
+| **Call type** | **Human** or **AI calls**. |
+| **Department** | All departments, or one. |
+| **Status** | All statuses, or one status. |
+| **Sort by** / **Order** | Sort by completion time (and more), **Descending** or **Ascending**. |
+| **Date filter** | Filter by recording time: **None**, **Single** day, or a **Range**. |
+| **Call flag** | Show calls with a particular flag. |
+| **Specialized parameter** | Show calls where a [fatal incident or tracker](/Pages/specializaParameters) was found. |
+| **Appealed for review** / **Appeal resolved** | Show only appealed calls, or only appeals that have been answered. |
 
-<Tip>
-**Build a coaching list in seconds:** set **Call Flag → Fatal Call**, choose a date range, and sort by Completion Time.
-</Tip>
-
-## Read a call report
-
-Click any call to open its **File Report**.
-
-<Frame caption="File Report — header, call details, and scoring">
-  <img
-    src="/images/guide-call-report.jpg"
-    alt="Call report with numbered callouts"
-  />
-</Frame>
-
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Report actions** | **Export** the report as PDF (yellow icon), **Mark as Reviewed**, or **Edit** the scores. |
-| 2 | **Flags** | Trackers the call matched, for example _Customer Dissatisfaction_. |
-| 3 | **Call Details** | File name (with copy button), agent, department, work code, recording time, duration, and call tag. |
-| 4 | **Scoring** | Obtained score and maximum score for each category. Click a category to expand its parameters. **Total Score** is shown at the bottom. |
-
-Scroll down for the audio and the AI insights:
-
-<Frame caption="File Report — audio and AI insights">
-  <img
-    src="/images/guide-call-report-insights.jpg"
-    alt="Call report audio, summary, reasoning and suggestion with numbered callouts"
-  />
-</Frame>
-
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Audio File** | Play the recording without leaving the report. |
-| 2 | **Summary · Reasoning · Suggestion** | What happened on the call, why each parameter scored as it did, and how the agent can improve. Click **Show More** to expand. |
-| 3 | **Add parameter** | Create a custom parameter for something this report didn't check. It will be evaluated on every future call. |
-
-## Edit a score
-
-Reviewers can correct the AI when needed.
-
-<Frame caption="File Report in edit mode">
-  <img
-    src="/images/guide-call-report-edit.jpg"
-    alt="Call report in edit mode with numbered callouts"
-  />
-</Frame>
-
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Fatal Incident toggle** | Turn on to void the call (score zero), or off to restore a call flagged by mistake. |
-| 2 | **Work Code** | Select the correct work code if the AI chose the wrong one. |
-| 3 | **Score pencil** | Click to change the obtained score for a category or parameter. |
-| 4 | **Back** | Leave edit mode. |
-
-<Steps>
-  <Step title="Open the report and click Edit">
-    The report switches to edit mode.
-  </Step>
-  <Step title="Make your corrections">
-    Change scores, the work code, or the fatal incident status.
-  </Step>
-  <Step title="Leave edit mode">
-    Click **Back**. The call's status changes to **Updated**.
-  </Step>
-  <Step title="Mark as reviewed">
-    Click **Mark as Reviewed** so your team knows the call has been checked.
-  </Step>
-</Steps>
-
-## Handle score appeals
-
-When an agent disagrees with a score, they can appeal it. Appealed calls are counted under **Appealed for Review**.
-
-<Steps>
-  <Step title="Find appealed calls">
-    Click **Filters**, turn on **Appealed for Review**, and click **Apply Filters**.
-  </Step>
-  <Step title="Open the call">
-    Review the agent's appeal from the report.
-  </Step>
-  <Step title="Respond">
-    Respond to the appeal and correct the score if needed. The call moves to **Appeal Resolved**.
-  </Step>
-</Steps>
+Click **Apply filters** to update the list, or **Clear all** to reset.
 
 ## Download or email reports in bulk
 
-Click **Bulk Download** to export many reports at once.
+Click **Bulk export** to download many call reports at once, or email them.
 
-<Frame caption="Bulk Export dialog">
-  <img
-    src="/images/guide-bulk-export.jpg"
-    alt="Bulk Export dialog with numbered callouts"
-  />
-</Frame>
+| Option | Description |
+| --- | --- |
+| **One day / Date range** | Export calls from a single day or a range of days. Leave the day empty to export every call. |
+| **Agent** | All agents, or one agent. |
+| **Department** | All departments, or one. |
+| **Specialized parameter** | Only calls where a particular fatal incident or tracker was found. |
+| **File type** | **PDF** or **CSV**. |
+| **Download / Send by email** | Download the reports now, or email them. Large exports are emailed to you as a secure download link. |
 
-| # | Element | Description |
-| :-: | --- | --- |
-| 1 | **Date** | Choose **Single Day** or a range, then pick the date(s). Leave empty to export everything. |
-| 2 | **Agent · Department · Specialized Parameter** | Optional filters to narrow the export. |
-| 3 | **File Type** | **PDF** for full reports, **CSV** for a spreadsheet of scores. |
-| 4 | **Cancel · Send Email · Download** | Close the dialog, email the reports, or download the file. |
+## The call report
+
+Click any call in the list to open its report.
+
+### Header
+
+The header shows the file name, agent, department, recording time and duration, with these actions:
+
+| Action | What it does |
+| --- | --- |
+| **Download** | Downloads this report as **PDF** or **CSV**. |
+| **Edit scores** | Switches the report into edit mode. See [Edit a score](#edit-a-score). |
+| **Mark as reviewed** | Confirms you have checked the report. The status changes to **Reviewed**. |
+| **Respond to Review** | Shown only when the agent has appealed. See [Answer a score appeal](#answer-a-score-appeal). |
+| **Back to Call Scoring** | Returns to the list, keeping your filters. |
+
+### Recording
+
+Play the call in the **Recording** player.
+
+### Scoring by category
+
+Shows the total score (for example **92 / 100**) and a bar for each category with the points earned out of the points available — for example _Closing 14 / 14_. Click a category to see each of its parameters. Your **Custom parameters** appear as their own row.
+
+Below the categories, **Noticed something this report didn't check? Add a custom parameter →** takes you to [Parameter Settings](/Pages/customParameters#add-a-custom-parameter).
+
+### Call details
+
+| Field | Description |
+| --- | --- |
+| **Agent** | The agent on the call. |
+| **Department** | The agent's department. |
+| **Work code** | Why the customer called. See [Work codes](/Pages/customParameters#work-codes). |
+| **Recorded** | Date and time of the call. |
+| **Duration** | Length of the call. |
+| **Call tag** | A tag from your phone system, if any. |
+
+### Summary, Reasoning and Suggestion
+
+| Tab | What it shows |
+| --- | --- |
+| **Summary** | An AI-written summary of the conversation. |
+| **Reasoning** | Why the AI gave each score. |
+| **Suggestion** | Coaching suggestions for the agent. |
+
+## Edit a score
+
+If the AI got something wrong, you can correct it.
+
+<Steps>
+  <Step title="Click Edit scores">
+    The report switches to edit mode. A pencil icon appears next to each category.
+  </Step>
+  <Step title="Edit a category">
+    Click the pencil next to a category. A dialog lists each parameter with its obtained score and the maximum. Change the numbers — the category score is their total — and click **Save**.
+  </Step>
+  <Step title="Correct the work code or fatal flag (if needed)">
+    In **Call details**, change the **Work code**, or switch the **Fatal incident** toggle on or off.
+  </Step>
+  <Step title="Click Back">
+    Leave edit mode. The call's status changes to **Updated**.
+  </Step>
+</Steps>
+
+<Tip>
+  If the AI keeps making the same mistake, improve the parameter's description in [Parameter Settings](/Pages/customParameters) instead of editing every call.
+</Tip>
+
+## Answer a score appeal
+
+Agents can appeal a score they disagree with. Appealed calls show **Appeal open** next to the file name, a **Score appeal** box with the agent's message, and the status **Waiting for a reply**.
+
+<Steps>
+  <Step title="Find appealed calls">
+    Click the **Appealed for review** tile, or check the bell icon at the top-right for appeals waiting for review.
+  </Step>
+  <Step title="Open the call and review it">
+    Listen to the recording and read the scores and reasoning. Edit the scores if the agent is right.
+  </Step>
+  <Step title="Click Respond to Review">
+    The **Score Review** dialog shows the agent's feedback. Write **Your response** (up to 500 characters).
+  </Step>
+  <Step title="Click Send Response">
+    The agent receives your reply, and the call moves to **Appeal resolved**.
+  </Step>
+</Steps>

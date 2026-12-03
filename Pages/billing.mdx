@@ -1,55 +1,68 @@
 ---
-title: "Billing & Subscription"
-description: "Track your balance and usage, manage subscriptions, and download invoices."
+title: "Billing & Usage"
+description: "See what you have spent and where it goes, set spending limits, and manage your plans, subscriptions, invoices and payments."
 icon: "credit-card"
 ---
 
-**Billing & Subscription** shows your account balance, subscriptions, usage, and invoices. Only **Admins** can access this page.
+**Billing & usage** shows what you have spent, where it goes, and the limits that keep it in check. It has two pages: **Usage & limits** and **Payments & plans**.
 
-**To open it:** in the sidebar, under **Configuration**, click **Billing**.
+**To open it:** in the sidebar, under **Administration**, click **Billing & usage** — or click the workspace card at the top of the sidebar.
 
-## Current balance
+<Note>
+  Only organization **Admins** can open Billing & usage.
+</Note>
 
-The balance card at the top shows:
+## Usage & limits
 
-| Item | Description |
+Choose the period at the top-right (for example **This month**).
+
+### Summary tiles
+
+| Tile | Meaning |
 | --- | --- |
-| **Current Balance** | Funds available, with a **Credit Available** badge when credit applies. |
-| **Spent this month** | Usage so far in the current month. |
-| **Plan type** | For example **Postpaid**. |
-| **Remaining / Used** | A progress bar comparing remaining and used balance. |
+| **Balance left** | Your balance, plan (**Prepaid** or **Postpaid**) and how much of the amount paid is left. |
+| **Spent this month** | Spend so far, with the average per day. |
+| **Projected month end** | What you'll spend by the end of the month if the current pace holds. |
+| **Spent today** | Today's spend, and how many spending limits have been reached. |
 
-Call scoring, custom parameters, trackers, stereo accuracy, and agent reports are charged against this balance. Your balance is also shown on the [Upload Calls](/Pages/callUpload) page.
+### Where the money goes
 
-## Subscriptions
+Xperia charges for four resources:
 
-The **AI Assistant** subscription unlocks the _Talk to Your Data_ chat assistant (see [AI Assistant](/Pages/aiAssistant)). Its card shows the price, its status (for example _Active until …_), and an **Auto recharge** toggle that renews it automatically. Click **Cancel Subscription** to stop it.
-
-## Usage and totals
-
-| Card | Description |
+| Resource | What it covers |
 | --- | --- |
-| **Total Paid** | Everything paid since the account was created. |
-| **Consumed Balance** | Everything used to date. |
-| **Current Month Consumption** | A daily breakdown of this month's usage. |
+| **Call analytics** | Scoring uploaded and integrated calls. |
+| **Live monitoring** | Live Call AI monitoring, per call minute. |
+| **Agent assist** | Live Call AI agent assist, per call minute. |
+| **Agent reports** | Monthly agent performance reports. |
 
-## Invoices and payment history
+- **Spend per day** — a chart of each day's spend, by resource (Pakistan time).
+- **Where it goes this month** — each resource's share of the month's spend, and how much of its monthly limit is used.
 
-- **Invoices** lists your monthly billing statements. Click **PDF** to download one, or **Export** to download the list. Months without an invoice show _N/A_.
-- **Payment History** lists every transaction on record.
+### Spending limits
 
-## What is charged
+Set a **daily** and/or **monthly** limit for each resource. When a limit is reached, that resource pauses until midnight (daily) or the 1st of the month (monthly), Pakistan time. Leave a box empty for no limit.
 
-| Item | Basis |
-| --- | --- |
-| Call scoring | Per call minute |
-| Custom parameters | Small extra charge per call minute, shown on each parameter |
-| Trackers | Extra charge per call minute while switched on |
-| Stereo accuracy | Higher per-call cost for stereo processing |
-| Agent Reports | \$1.00 per agent per month when first generated |
-| Fatal incident conditions | Free |
-| Daily call reports and fatal alerts by email | Free |
+The table shows each resource's spend **today** and **this month** against its limits, and a **Status** (for example **OK** or **No limit**). Click **Save limits** to apply changes.
 
 <Tip>
-  **To control spend:** use the Integrator's **Daily Percentage** and **Daily Limit**, switch off trackers you don't need, and assign custom parameters only to the departments that use them.
+  Spending limits are the safest way to control cost. For example, give **Call analytics** a daily limit so a large batch of uploads can't overspend.
 </Tip>
+
+### Daily consumption
+
+A day-by-day table for the month, newest first: **Calls**, **Minutes**, **Call QA** cost, **Agent reports** cost and **Total**, with a monthly subtotal. Click **Export** to download it.
+
+## Payments and plans
+
+Your plan, balance, subscriptions and payment history.
+
+**To open it:** in **Billing & usage**, click **Payments & plans**.
+
+| Section | Description |
+| --- | --- |
+| **Current balance** | Balance, plan (**Prepaid** or **Postpaid**), credit status, amount spent this month, and how much of your total is used. Click **Pay an invoice** to pay. |
+| **Subscriptions** | Add-ons such as the **Advanced BI Dashboard** (yearly) and the **AI Assistant** (monthly), with price, **Auto recharge** switch, the date they are active until, and **Cancel subscription**. |
+| **Live Call AI** | **Live monitoring** and **Agent assist**, charged per call minute for the agents you choose: agents with seats, price per minute, paid-until date and **Turn on**. Turning a product off keeps seats, workflows and the knowledge base. |
+| **Invoices** | Monthly billing statements. Click **PDF** to download one, or **Export** for the list. |
+| **Payment history** | Every payment with date, service, amount and invoice. Click **Show all** to see the full list, or **Export**. |
