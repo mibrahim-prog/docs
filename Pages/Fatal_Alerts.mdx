@@ -1,21 +1,21 @@
 ---
 title: "Emails & Alerts"
-description: "Choose which emails Xperia sends, and who gets them."
+description: "Choose which emails Xperia sends — reports and alerts — and who gets them."
 icon: "envelope"
 ---
 
 **Configure → Emails & alerts**
 
-| Tab | Sends | Price |
+| Tab | What it sends | Price |
 | --- | --- | --- |
-| **Agent reports** | Monthly report per agent | \$1 per report |
-| **Call reports** | Daily per-call PDF | Free |
-| **Fatal alerts** | Email for every fatal call | Free |
-| **Live call alerts** | Email when a live call breaks a rule | Free |
+| **Agent reports** | A monthly performance report for each agent | \$1 per report |
+| **Call reports** | A daily PDF per call: scorecard, summary and coaching tips | Free |
+| **Fatal alerts** | An email for every uploaded call with a fatal incident | Free |
+| **Live call alerts** | An email when a live call breaks a rule or fires an alert | Free |
 
-## Agent reports
+## Agent reports and Call reports
 
-Click **Add agent**, then **Edit recipients** to add Cc. Use the switch to pause.
+Both tabs use the same list: each agent, the email their report goes to, and who is in **Cc**.
 
 <Frame>
   <img
@@ -24,9 +24,36 @@ Click **Add agent**, then **Edit recipients** to add Cc. Use the switch to pause
   />
 </Frame>
 
+| Control | What it does |
+| --- | --- |
+| **Add agent** | Start sending reports for an agent |
+| **Edit recipients** | Change the agent's email or Cc list |
+| **Switch** | Pause or resume that agent's emails |
+| **Delete** | Stop and remove the agent |
+| **Download sample** | See what the report looks like |
+
+**To change who gets a report:** click **Edit recipients**, update **To (Agent Email)**, type a Cc address and click **\+**, then **Save**. The agent name can't be changed — delete and re-add instead.
+
+<Frame>
+  <img
+    src="/images/xp-edit-recipients.jpg"
+    alt="Edit recipients"
+  />
+</Frame>
+
 ## Fatal alerts
 
-Turn **Alerts on**, add emails in **To** and **Cc**, click **Save**.
+<Steps>
+  <Step title="Open the Fatal alerts tab">
+  </Step>
+  <Step title="Turn Alerts on">
+  </Step>
+  <Step title="Add emails in To and Cc">
+    Type an address and press Enter.
+  </Step>
+  <Step title="Click Save">
+  </Step>
+</Steps>
 
 <Frame>
   <img
@@ -37,7 +64,7 @@ Turn **Alerts on**, add emails in **To** and **Cc**, click **Save**.
 
 ## Live call alerts
 
-Choose who is emailed per department, and when.
+Who [live monitoring](/Pages/liveCallAI) emails when it finds something on a call. Set it once for **All departments**, or per department.
 
 <Frame>
   <img
@@ -45,3 +72,20 @@ Choose who is emailed per department, and when.
     alt="Live call alerts"
   />
 </Frame>
+
+**To add a department**, click **Add department**:
+
+<Frame>
+  <img
+    src="/images/xp-alert-department.jpg"
+    alt="Set up alert emails"
+  />
+</Frame>
+
+| Field | Options |
+| --- | --- |
+| **Calls from** | The department |
+| **Email when** | A fatal rule is broken · A workflow alert fires · Customer details don't match your records · Daily summary |
+| **Send to** | Admins and Managers of your organization |
+
+Click **Save**. Use the pencil to change it, the switch to pause it, or the bin to remove it.

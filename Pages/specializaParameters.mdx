@@ -13,16 +13,74 @@ icon: "shield-halved"
   />
 </Frame>
 
-<CardGroup cols={2}>
-  <Card title="Fatal incidents" color="#DC2626" icon="triangle-exclamation">
-    **Free.** If found, the call scores **zero**. Click **Add condition**.
-  </Card>
-
-  <Card title="Trackers" color="#E59E00" icon="satellite-dish">
-    **Paid per minute.** For insight only, no effect on score. Click **Add tracker**.
-  </Card>
-</CardGroup>
+|  | Fatal incidents | Trackers |
+| --- | --- | --- |
+| **What it is** | A serious mistake that must never happen | A signal you want to count, like churn risk |
+| **Effect on score** | Call is voided and scores **0** | None — insight only |
+| **Price** | Free | Paid, per call minute |
+| **Where results show** | Call report, Call Scoring filters, Dashboard, fatal alert emails | Call report, Call Scoring filters, Dashboard |
 
 <Tip>
-  Get an email for every fatal call: click **Set up fatal incident email alerts →**.
+  Choose **Call Type** and **Department** at the top first — each scorecard has its own list.
 </Tip>
+
+## Add a fatal incident
+
+<Steps>
+  <Step title="Click + Add condition">
+    In the **Fatal incidents** box.
+  </Step>
+  <Step title="Name it">
+    e.g. _Agent Used Abusive Language_.
+  </Step>
+  <Step title="Describe what triggers it">
+    e.g. _Agent uses abusive, insulting or inappropriate language_. Be specific.
+  </Step>
+  <Step title="Click Add condition">
+    New calls are checked for it.
+  </Step>
+</Steps>
+
+<Frame>
+  <img
+    src="/images/xp-add-condition.jpg"
+    alt="Add a fatal condition"
+  />
+</Frame>
+
+<Warning>
+  A fatal incident sets the whole call to **0**. Keep conditions narrow so only real breaches trigger them.
+</Warning>
+
+**Change one:** click the pencil. **Remove one:** click the bin. Hover **(i)** to read the full rule.
+
+Want an email for every fatal call? Click **Set up fatal incident email alerts →** — see [Emails & Alerts](/Pages/Fatal_Alerts#fatal-alerts).
+
+## Add a tracker
+
+<Steps>
+  <Step title="Click + Add tracker">
+    In the **Trackers** box.
+  </Step>
+  <Step title="Name it">
+    e.g. _Refund Risk_.
+  </Step>
+  <Step title="Describe what to look for">
+    e.g. _Flag calls where the customer asks for a refund and seems likely to escalate if denied_.
+  </Step>
+  <Step title="Pick what it means">
+    **Warning sign** (bad, e.g. churn) or **Positive signal** (good, e.g. upsell chance).
+  </Step>
+  <Step title="Click Generate">
+    The AI builds the tracker and shows its price.
+  </Step>
+</Steps>
+
+<Frame>
+  <img
+    src="/images/xp-add-tracker.jpg"
+    alt="Add a tracker"
+  />
+</Frame>
+
+Each tracker has an **On/Off** switch — turn it off to stop checking (and paying) without deleting it.

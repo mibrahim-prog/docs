@@ -1,10 +1,12 @@
 ---
 title: "Call Integration"
-description: "Bring calls in automatically from your phone system."
+description: "Bring calls in automatically from your phone system, and control how many are scored."
 icon: "plug"
 ---
 
 **Configure → Source connectors → Call integration**
+
+Instead of uploading calls by hand, connect your phone system and calls arrive in Xperia on their own.
 
 <Frame>
   <img
@@ -13,19 +15,78 @@ icon: "plug"
   />
 </Frame>
 
-| Method | How |
-| --- | --- |
-| **Push** | Your system sends each call to our API |
-| **Pull** | We fetch calls from your system — set up by our team |
+## Push or Pull
+
+| Method | How it works | Who sets it up |
+| --- | --- | --- |
+| **Push** | Your system sends each call to Xperia's API | You — Xperia gives you credentials |
+| **Pull** | Xperia fetches calls from your system on a schedule | Our sales and support team |
+
+<Warning>
+  Switching from Pull to **Push** stops Xperia fetching calls. Calls then arrive only when your system sends them. Xperia asks you to confirm first.
+</Warning>
 
 ## Pull settings
 
-| Tab | Use it to |
+| Control | What it does |
 | --- | --- |
-| **Limits** | Score a share of each day's calls, set a daily cap, give some agents a bigger share |
-| **Call fields** | See the data each call carries |
-| **Filters** | Pull only calls that match |
+| **On / Off** | Pause or resume fetching calls |
+| **Change start time** | Fetch calls recorded from this date and time onward |
+
+<Frame>
+  <img
+    src="/images/xp-change-start.jpg"
+    alt="Change start time"
+  />
+</Frame>
+
+### Limits — how many calls to score
+
+| Setting | What it does |
+| --- | --- |
+| **Share of each day's calls** | Percent of calls scored. 20% ≈ 1 in 5 calls |
+| **Most calls per day** | Scoring stops for the day after this many |
+| **Agents with their own share** | Score more of some agents' calls, e.g. new joiners |
+
+Change the numbers and click **Save limits**.
+
+**To give an agent a bigger share**, click **Add agent**, pick the agent and enter the **Extra share** (added on top of everyone's share), then **Add**.
+
+<Frame>
+  <img
+    src="/images/xp-add-agent-share.jpg"
+    alt="Add agent share"
+  />
+</Frame>
+
+### Call fields
+
+The data your phone system sends with each call (caller number, call ID, operator, direction, time, duration…). Use these to build filters.
+
+### Filters — pull only some calls
+
+Only calls that match **every** enabled filter are pulled in. With no filters, every call is pulled.
+
+<Steps>
+  <Step title="Open the Filters tab and click Add Filter">
+  </Step>
+  <Step title="Select key">
+    A call field, e.g. _CALLDIRECTION_.
+  </Step>
+  <Step title="Pick the data type and values">
+    e.g. _One of: IN_. Values must match your system exactly.
+  </Step>
+  <Step title="Leave Filter status Enabled and click Add Filter">
+  </Step>
+</Steps>
+
+<Frame>
+  <img
+    src="/images/xp-add-filter.jpg"
+    alt="Add filter"
+  />
+</Frame>
 
 <Tip>
-  Calls not arriving? Check the switch is **On**, the start time, limits and filters.
+  Calls not arriving? Check the switch is **On**, the start time, the limits, and that filters aren't too strict.
 </Tip>

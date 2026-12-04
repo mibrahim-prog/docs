@@ -1,55 +1,146 @@
 ---
 title: "Parameter Settings"
-description: "What every call is scored on: category weights, custom parameters and work codes."
+description: "Decide what every call is scored on: category weights, custom parameters and work codes."
 icon: "sliders"
 ---
 
 **Configure → Parameter settings**
 
-<Tip>
-  Choose **Call Type** and **Department** at the top first. Changes apply to new calls only.
-</Tip>
+This is where you decide **what the AI checks on every call** and **how many points each check is worth**. A call's score out of 100 comes from these settings.
+
+<Note>
+  Admins and Managers only. Changes apply to calls scored **from now on** — old scores don't change.
+</Note>
+
+## Choose which scorecard to edit
+
+Every call type and department has its own scorecard. Pick it first, at the top-right:
+
+| Option | What it means |
+| --- | --- |
+| **Call Type** | **Human** = calls handled by people. **AI** = calls handled by an AI agent. |
+| **Department** | **Default** = used for every department without its own settings. Pick a department to give that team its own scorecard. |
+
+The page has three tabs:
+
+| Tab | What it's for |
+| --- | --- |
+| **Category weightage** | How the 100 points are split between categories and their parameters |
+| **Custom parameters** | Your own checks, written in plain words |
+| **Specialized parameters** | Fatal incidents and trackers — see [Specialized Parameters](/Pages/specializaParameters) |
 
 ## Category weightage
 
-Weights must add up to **100**. Click **Edit weights** to change them.
+Categories are the built-in scoring areas — for example **Call Opening**, **Closing**, **Communication**, **Hold Procedure**, **Listening**, **Personalisation**, **Probing**, **Responsibility**, **Tone** and **Upselling**. Each category holds several parameters.
+
+Click a category to see its parameters and their points. Hover over **(i)** to read what a parameter checks.
 
 <Frame>
   <img
-    src="/images/xp-parameters.jpg"
-    alt="Category weightage"
+    src="/images/xp-category-open.jpg"
+    alt="Category opened"
+  />
+</Frame>
+
+### Change the points
+
+<Steps>
+  <Step title="Pick Call Type and Department">
+    Choose the scorecard you want to change.
+  </Step>
+  <Step title="Click Edit weights">
+    The **Edit Category Weightage** window opens with every parameter.
+  </Step>
+  <Step title="Type the points for each parameter">
+    A category's points are the total of its parameters. Set a parameter to **0** to stop scoring it.
+  </Step>
+  <Step title="Check the total is 100/100">
+    The badge at the top must show **100/100**.
+  </Step>
+  <Step title="Click Save Changes">
+    New calls are scored with the new points.
+  </Step>
+</Steps>
+
+<Frame>
+  <img
+    src="/images/xp-edit-weights.jpg"
+    alt="Edit Category Weightage"
   />
 </Frame>
 
 ## Custom parameters
 
-Your own checks, scored on every call.
+Custom parameters are checks you write in plain words, for things specific to your business — for example _agent confirmed the delivery address_. Xperia scores them on every call and adds them to the total.
 
 <Frame>
   <img
     src="/images/xp-custom-parameters.jpg"
-    alt="Custom parameters"
+    alt="Custom parameters list"
   />
 </Frame>
 
-### Add a custom parameter
+| Column | Meaning |
+| --- | --- |
+| **Display name** | The name shown in reports |
+| **Data type** | **bool** = yes/no. **float** = can give partial marks |
+| **Parameter cost** | Extra cost per call minute for checking it |
+| **Departments** | Where it is scored |
+| **Description** | What the AI checks — written by the AI from your words |
+| **Actions** | Pencil = edit, bin = delete |
 
-Click **Add parameter** and follow 4 steps: **Describe it → Review the cost → Set its weight → Done**.
+### Add a new parameter
+
+<Steps>
+  <Step title="Click Add parameter">
+    On the **Custom parameters** tab.
+  </Step>
+  <Step title="Describe it">
+    - **Parameter name** — short and clear, e.g. _Politeness_.
+    - **Mark it false if…** — when should the agent **lose** marks? e.g. _agent did not confirm the customer's name_.
+    - **Departments** — where to score it. Leave all empty for the **Default** set.
+    - **Check this on every call** — **On** checks every call even when the behaviour wasn't needed. Turn it off for things that only apply sometimes.
+
+    Click **Next**.
+  </Step>
+  <Step title="Review the cost">
+    The AI writes the full description and shows the **cost per call minute**. Check it, then click **Add Parameter** (or **Back** to change it).
+  </Step>
+  <Step title="Set its weight">
+    Give it points. The total must stay at 100.
+  </Step>
+  <Step title="Done">
+    It is scored on new calls from now on.
+  </Step>
+</Steps>
 
 <Frame>
   <img
     src="/images/xp-add-parameter.jpg"
-    alt="Add a custom parameter"
+    alt="Step 1 — Describe it"
+  />
+</Frame>
+
+<Frame>
+  <img
+    src="/images/xp-parameter-cost.jpg"
+    alt="Step 2 — Review the cost"
   />
 </Frame>
 
 <Tip>
-  Write **Mark it false if…** like you'd explain it to a new QA analyst.
+  Write **Mark it false if…** the way you'd explain it to a new QA analyst. The clearer it is, the more accurate the scores.
 </Tip>
+
+### Edit or delete a parameter
+
+Click the **pencil** to change it — the same 4 steps open with your current values. Departments already assigned can't be removed. Click the **bin** to delete it.
 
 ## Work codes
 
-The reason for each call. Choose **AI-generated** or **Custom list**.
+A work code is **why the customer called** — e.g. _wrong size shoe_. It shows on every report and can be used to filter calls.
+
+**Configure → Parameter settings → Work codes**
 
 <Frame>
   <img
@@ -57,3 +148,10 @@ The reason for each call. Choose **AI-generated** or **Custom list**.
     alt="Work codes"
   />
 </Frame>
+
+| Option | How it works | Choose it when |
+| --- | --- | --- |
+| **AI-generated** | The AI writes a short code for each call | You're starting out, or call reasons vary a lot |
+| **Custom list** | You make a list; the AI picks the best match | You need fixed codes for reporting |
+
+Click a card to switch. With **Custom list**, add your codes in the list that appears.

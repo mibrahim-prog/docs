@@ -1,24 +1,34 @@
 ---
 title: "Live Call AI Setup"
-description: "Set up live monitoring and agent assist."
+description: "Set up live monitoring and agent assist: workflows, monitoring rules, knowledge base and connections."
 icon: "headset"
 ---
 
 **Configure → Live Call AI setup**
 
+Live Call AI listens to calls **while they happen**. There are two products:
+
 <CardGroup cols={2}>
   <Card title="Live monitoring" icon="tower-broadcast">
-    Checks calls against your script and rules, and alerts managers.
+    Checks each call against your script and rules, and alerts managers. Results show in [Live Monitoring](/Pages/liveMonitoring).
   </Card>
 
   <Card title="Agent assist" icon="headset">
-    Shows agents what to say and looks up answers during the call.
+    Shows the agent what to say next, and looks up answers in your documents and systems during the call.
   </Card>
 </CardGroup>
 
-## Overview
+The setup has five pages:
 
-Turn each product on, see seats, price and the setup checklist. Agents use the **Windows desktop app**.
+| Page | What you set up |
+| --- | --- |
+| [Overview](#overview) | Turn products on, give seats |
+| [Workflows](#workflows) | The call script, rules, fatal mistakes, alerts and agent assist situations |
+| [Monitoring rules](#monitoring-rules) | Which calls are monitored, scored, recorded |
+| [Knowledge base](#knowledge-base) | Documents agents get answers from |
+| [Connections](#connections) | Your systems agent assist can look things up in |
+
+## Overview
 
 <Frame>
   <img
@@ -27,24 +37,40 @@ Turn each product on, see seats, price and the setup checklist. Agents use the *
   />
 </Frame>
 
+| Item | Meaning |
+| --- | --- |
+| **On / Off** | Whether the product is running. **Turn on** starts it. Turning off keeps your workflows and seats. |
+| **Agents** | Agents with a seat, out of the seats you have |
+| **Price per call minute** | What each monitored minute costs |
+| **Paid until** | End of the current billing period |
+| **Setup** | Checklist of what's still needed |
+| **Download the desktop app · Windows** | The app agents use during calls |
+
+### Turn it on
+
 <Steps>
   <Step title="Write a workflow">
-    Script, rules, fatal mistakes and situations.
+    See [Workflows](#workflows).
   </Step>
-  <Step title="Add knowledge base documents">
-    Policies and guides.
+  <Step title="Add documents">
+    See [Knowledge base](#knowledge-base).
+  </Step>
+  <Step title="Choose who gets alerts">
+    See [Live call alerts](/Pages/Fatal_Alerts#live-call-alerts).
   </Step>
   <Step title="Give agents seats">
-    Click **Choose agents**.
+    Click **Choose agents** — it opens **Team & access**. Tick **Monitoring** or **Assist** for each agent.
+  </Step>
+  <Step title="Agents install the desktop app">
+    They sign in with their Xperia account.
   </Step>
   <Step title="Click Turn on">
-
   </Step>
 </Steps>
 
 ## Workflows
 
-One per department: call script stages, **Every call must** rules, **Fatal if the agent**, **Alert when**, and agent assist situations. Click **Set up from documents** to let AI draft it.
+A workflow is **what calls are checked against, and what agents see**. There is one workflow per **Department** (agents without a department use **Default**). Pick the department at the top and click **Save workflow** after any change.
 
 <Frame>
   <img
@@ -53,9 +79,82 @@ One per department: call script stages, **Every call must** rules, **Fatal if th
   />
 </Frame>
 
+<Tip>
+  **Set up from documents** — upload your SOPs, call script and policies and the AI drafts the whole workflow for you. Under **More** you can also **Paste your SOP text** or **Import from QuickTalk**.
+</Tip>
+
+### Call script
+
+The stages every call should go through, in order — e.g. Greeting → Verify the customer → Understand the problem → Resolve → Offer further help → Closing.
+
+| Option | What it does |
+| --- | --- |
+| **Agents must follow this order** | Stages must happen in the listed order |
+| **Also check uploaded calls** | Also check uploaded calls against this script (paid, per minute) |
+| **Paste your script** | Paste a whole script; the AI splits it into stages |
+| **Add stage** | Add one stage |
+| Row switch · ↑ ↓ · bin · **Edit** | Turn a stage off, move it, delete it, or change it |
+
+**To add or change a stage**, click **Add stage** or **Edit**:
+
+<Frame>
+  <img
+    src="/images/xp-edit-stage.jpg"
+    alt="Edit a stage"
+  />
+</Frame>
+
+| Field | What to write |
+| --- | --- |
+| **Stage** | Short name, e.g. _Greeting_ |
+| **What the agent should do** | One sentence — agents see this as their next step |
+| **Example lines** | Up to 6 sample sentences, in Urdu, Roman Urdu or English |
+| **When** | Only if timing matters, e.g. _At the start of the call_ |
+| **Required** | On = every call must have it. Skipping an optional stage never lowers the score |
+
+Click **Done**, then **Save workflow**.
+
+### Rules, fatal mistakes and alerts
+
+<Frame>
+  <img
+    src="/images/xp-workflow-rules.jpg"
+    alt="Every call must, Fatal if the agent, Alert when"
+  />
+</Frame>
+
+| Box | Use it for | Example |
+| --- | --- | --- |
+| **Every call must** | Things that must happen on every call | _Give a ticket number if the issue isn't solved_ |
+| **Fatal if the agent** | Serious mistakes — the call scores 0 | _Asks the customer for their password_ |
+| **Alert when** | Things managers must hear about at once | _Customer threatens legal action_ |
+
+Click **\+ Add a rule**, **\+ Add a fatal** or **\+ Add an alert**, type it in plain words, and click **Add**. Use the switch to turn one off, or **×** to remove it. **Who is emailed →** opens [Live call alerts](/Pages/Fatal_Alerts#live-call-alerts).
+
+### Agent assist situations
+
+"When this happens on a call, show the agent this." Click **Add situation**:
+
+<Frame>
+  <img
+    src="/images/xp-add-situation.jpg"
+    alt="New situation"
+  />
+</Frame>
+
+| Field | What to write |
+| --- | --- |
+| **Name** | e.g. _Customer asks for a refund_ |
+| **When does this happen?** | What the customer says, e.g. _"paisay wapis chahiye"_ |
+| **Tell the agent** | What to say or do — shown on a card in the desktop app |
+| **Only after** | Steps that must happen first, e.g. _identity verified_ |
+| **Note down from the call** | Details to capture, e.g. _order number_ |
+| **Look up in** | A [connection](#connections) to fetch live data |
+| **Alert** | Also alert managers |
+
 ## Monitoring rules
 
-Which calls are monitored, whether they are scored on Xperia, recorded, and used by the AI Assistant.
+Which calls are monitored live, and what happens after. Without a rule, **every call** of an agent with a seat is monitored. An agent's own rule beats their department's.
 
 <Frame>
   <img
@@ -64,9 +163,42 @@ Which calls are monitored, whether they are scored on Xperia, recorded, and used
   />
 </Frame>
 
+| Tab | What it controls |
+| --- | --- |
+| **Which calls are monitored** | Every call, a number per day, or a share of calls |
+| **Score on Xperia** | Also score monitored calls like uploads — they show in Call Scoring and cost the same |
+| **Record calls** | Keep the audio for the call log (deleted after your [retention period](/Pages/workspaceSettings#data-retention)) |
+| **AI Assistant** | Let the AI Assistant answer from live calls too |
+
+**To add a rule**, click **Add rule**:
+
+<Frame>
+  <img
+    src="/images/xp-add-monitoring-rule.jpg"
+    alt="Add a monitoring rule"
+  />
+</Frame>
+
+<Steps>
+  <Step title="Calls from">
+    Pick a department or agent.
+  </Step>
+  <Step title="Monitor">
+    **Every call**, **A number of calls a day** (keeps cost predictable), or **A share of calls** (e.g. 20%).
+  </Step>
+  <Step title="Pick them">
+    **At random** is recommended — agents can't guess which calls are checked.
+  </Step>
+  <Step title="Also monitor a call when">
+    Optional: start monitoring if a fatal rule is broken, the customer gets angry, or the agent gives details that don't match records.
+  </Step>
+  <Step title="Click Save rule">
+  </Step>
+</Steps>
+
 ## Knowledge base
 
-Documents live monitoring and agent assist answer from. Use **Try a question** to test.
+Documents live monitoring and agent assist answer from — scripts, SOPs, policies, FAQs.
 
 <Frame>
   <img
@@ -75,9 +207,34 @@ Documents live monitoring and agent assist answer from. Use **Try a question** t
   />
 </Frame>
 
+**To add a document**, click **Add document**:
+
+<Frame>
+  <img
+    src="/images/xp-add-document.jpg"
+    alt="Add a document"
+  />
+</Frame>
+
+<Steps>
+  <Step title="Choose files">
+    PDF, Word, text, Markdown or CSV, up to 10 MB each. You can pick several.
+  </Step>
+  <Step title="Title">
+    Give it a clear name.
+  </Step>
+  <Step title="Who can use it">
+    All departments, or just some.
+  </Step>
+  <Step title="Click Upload">
+  </Step>
+</Steps>
+
+Test it with **Try a question** at the top of the page.
+
 ## Connections
 
-APIs agent assist can call during a call, and their credentials. Admins only.
+Your systems that agent assist can look things up in during a call — e.g. an order status or account balance. Admins only.
 
 <Frame>
   <img
@@ -85,3 +242,24 @@ APIs agent assist can call during a call, and their credentials. Admins only.
     alt="Connections"
   />
 </Frame>
+
+**To add an API**, click **Add API**:
+
+<Frame>
+  <img
+    src="/images/xp-add-api.jpg"
+    alt="New API"
+  />
+</Frame>
+
+| Field | What to enter |
+| --- | --- |
+| **Name** | e.g. _Get refund status_ — situations pick APIs by this name |
+| **Method · URL** | e.g. GET `https://api.example.com/orders/{{order_number}}` — put call values in double braces |
+| **Sign in with** | A credential (below), or none |
+| **Needs from the call** | Values it needs, e.g. _order number_ |
+| **Show these fields** | What to show the agent, e.g. _status, refund date_ |
+| **Give up after (ms)** | Timeout |
+| **Notify managers** | Email when it fails, when the agent gives wrong info, or every time |
+
+Click **Save**, then **Test**. **Add credential** stores an API key or token (encrypted, never shown again).

@@ -1,14 +1,12 @@
 ---
 title: "Billing & Usage"
-description: "See spend, set spending limits, and manage plans and invoices. Admins only."
+description: "See your spend, set spending limits, and manage plans, subscriptions and invoices. Admins only."
 icon: "credit-card"
 ---
 
-**Administration → Billing & usage**
+**Administration → Billing & usage** (or click the workspace card at the top of the sidebar)
 
 ## Usage & limits
-
-Balance, spend this month, projected month end, and where the money goes.
 
 <Frame>
   <img
@@ -17,9 +15,18 @@ Balance, spend this month, projected month end, and where the money goes.
   />
 </Frame>
 
+| Tile | Meaning |
+| --- | --- |
+| **Balance left** | What's left of what you paid. **Prepaid** = pay first. **Postpaid** = billed after |
+| **Spent this month** | Total so far, and the daily average |
+| **Projected month end** | Where you'll land at this pace |
+| **Spent today** | Today's spend, and how many limits are reached |
+
+You pay for four things: **Call analytics** (scoring calls), **Live monitoring**, **Agent assist**, and **Agent reports**.
+
 ## Spending limits
 
-Set a daily or monthly limit per resource. When reached, it pauses until midnight or the 1st. Click **Save limits**.
+A limit stops a resource before it overspends.
 
 <Frame>
   <img
@@ -28,9 +35,22 @@ Set a daily or monthly limit per resource. When reached, it pauses until midnigh
   />
 </Frame>
 
-## Payments and plans
+<Steps>
+  <Step title="Find the resource">
+    e.g. Call analytics.
+  </Step>
+  <Step title="Enter a Daily limit and/or Monthly limit">
+    Leave empty for no limit.
+  </Step>
+  <Step title="Click Save limits">
+  </Step>
+</Steps>
 
-Balance, subscriptions (Advanced BI, AI Assistant), Live Call AI, invoices and payment history.
+When a limit is reached, that resource **pauses** until midnight (daily) or the 1st of the month (monthly), Pakistan time. **Status** shows **OK**, **No limit** or reached.
+
+**Daily consumption** at the bottom lists calls, minutes and cost per day. Click **Export** to download it.
+
+## Payments and plans
 
 <Frame>
   <img
@@ -38,3 +58,11 @@ Balance, subscriptions (Advanced BI, AI Assistant), Live Call AI, invoices and p
     alt={"Payments & plans"}
   />
 </Frame>
+
+| Section | What you can do |
+| --- | --- |
+| **Current balance** | See balance and usage. **Pay an invoice** |
+| **Advanced BI / AI Assistant** | Turn **Auto recharge** on or off, see the renewal date, **Cancel subscription** |
+| **Live Call AI** | Turn **Live monitoring** or **Agent assist** on, see seats and price |
+| **Invoices** | Download monthly statements (PDF) |
+| **Payment history** | Every payment — **Show all** or **Export** |

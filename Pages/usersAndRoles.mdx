@@ -1,6 +1,6 @@
 ---
 title: "Team & Access"
-description: "Invite users, set roles and seats, and manage departments."
+description: "Invite users, set roles and access, give Live Call AI seats, and manage departments."
 icon: "users"
 ---
 
@@ -15,34 +15,76 @@ icon: "users"
   />
 </Frame>
 
+| Column | Meaning |
+| --- | --- |
+| **Role** | Admin, Manager or Agent |
+| **Department** | Where they work (**All** = whole organization) |
+| **Monitoring / Assist** | Tick to give a Live Call AI seat |
+| **Edit access** | Change role, departments and access |
+| **Delete** | Remove the user |
+
+### Invite a user
+
 <Steps>
   <Step title="Click Add user">
-    Enter email and name.
+
   </Step>
-  <Step title="Pick a role">
-    Admin, Manager or Agent. Department is optional.
+  <Step title="Email and Full Name">
+    They can't change their name themselves.
   </Step>
-  <Step title="Add User">
-    They get an email invite. Tick the Agent Assist box to send the desktop app link.
+  <Step title="Select Role">
+    Admin, Manager or Agent.
+  </Step>
+  <Step title="Department (optional)">
+  </Step>
+  <Step title="Agent Assist (optional)">
+    Tick to give a seat and email them the desktop app link and setup guide.
+  </Step>
+  <Step title="Click Add User">
+    They get an email invite.
   </Step>
 </Steps>
 
-Tick **Monitoring** or **Assist** to give a Live Call AI seat.
+### Change someone's access
+
+Click **Edit access**:
+
+<Frame>
+  <img
+    src="/images/xp-edit-access.jpg"
+    alt="Edit access"
+  />
+</Frame>
+
+| Setting | What it does |
+| --- | --- |
+| **Role** | **Admin** – everything. **Manager** – dashboards and limited settings. **Agent** – upload, view and download their own calls |
+| **Works in** | **The whole organisation**, or **Chosen departments only** |
+| **Access** | Fine-tune each area — Dashboards, Reports, Calls, Configuration, Live Call AI. **Changed** marks anything different from the role's default; click ↺ to reset |
+
+Click **Save** — it takes effect on their next click.
+
+<Note>
+  Agents always see their own calls, reports and live monitoring. The only extra you can give an Agent is the **Dashboard**.
+</Note>
 
 ## What each role can do
 
 |  | Admin | Manager | Agent |
 | --- | :-: | :-: | :-: |
 | Dashboard | ✅ | ✅ | If given |
-| Upload & own calls | ✅ | ✅ | ✅ |
-| All calls, scoring, parameters | ✅ | ✅ | — |
-| Reports | ✅ | ✅ | Own |
-| Integrations, emails, departments | ✅ | ✅ | — |
-| Users, billing, security, retention | ✅ | — | — |
+| Advanced BI | ✅ | ✅ | — |
+| Upload calls | ✅ | ✅ | ✅ |
+| Call history | ✅ | ✅ | Own calls |
+| Scoring & parameters | ✅ | ✅ | — |
+| Agent reports | ✅ | ✅ | Own, view only |
+| Live monitoring report | ✅ | ✅ | Own calls |
+| Departments, work codes, emails, integrations | ✅ | ✅ | — |
+| Users, billing, retention, security | ✅ | — | — |
 
 ## Departments
 
-Each team can have its own parameters, workflow and rules.
+Teams in your organization. Each can have its own [parameters](/Pages/customParameters), [workflow](/Pages/liveCallAI#workflows) and alert rules.
 
 <Frame>
   <img
@@ -50,3 +92,7 @@ Each team can have its own parameters, workflow and rules.
     alt="Departments"
   />
 </Frame>
+
+- **Add department** — type a name and click **Add Department**.
+- **Parameters** — opens that department's scorecard.
+- **Delete** — removes it. This can't be undone.
